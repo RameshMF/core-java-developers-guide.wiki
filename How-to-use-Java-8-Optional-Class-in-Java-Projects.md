@@ -9,17 +9,15 @@ Let us see key points about Java 8 Optional class
 * Using Optional can help you design better APIs in which, just by reading the signature of a method, users can tell whether to expect an optional value.
 In this article we will see how to use Java 8 Optional In Real-time Projects
 
-Let's take an example of Creating CRUD Operations Spring and Hibernate Framework.
+Let's take an example of Creating CRUD Operations `Spring `and `Hibernate Framework`.
 
-In typical Spring MVC web application, there are three layers namely Controller, Service, and DAO layer.
+In typical `Spring MVC web application`, there are three layers namely `Controller`, `Service`, and `DAO layer`.
 
-Let's see the usage of Optional Class API in each of layer.
+Let's see the usage of `Optional Class API` in each of layer.
 
 ## Usage of Optional Class API in DAO Layer
-In DAO layer, we write the code to retrieve a record by id or some fields from the database, basically, we are not sure whether the record exists or not, in that case, the method returns the null reference.
-
+In DAO layer, we write the code to retrieve a record by `id or some` fields from the database, basically, we are not sure whether the record exists or not, in that case, the method returns the null reference.
 Let's write a code to avoid such null pointer exception. 
-
 Example : 
 
 ```java
@@ -40,7 +38,7 @@ public Optional<User> loadUserByUsername(String userName) {
 
 }
 ```
-Note that the usage Optional.ofNullable() static factory method which returns value if present otherwise returns an empty Optional instance.
+Note that the usage ``Optional.ofNullable()`` static factory method which returns value if present otherwise returns an empty Optional instance.
 
 ## Usage of Optional Class API's in Service Layer
 Let's see how to use this code in Service Layer. In Service Layer, We need to handle whether the record exists or not. If it exists then return the object otherwise throw an exception or report an error to the client.
@@ -80,10 +78,10 @@ public User getUserById(Integer userId) throws BaseException {
 			() -> new ResourceNotFoundException(Integer.valueOf(userId)));
 }
 ```
-Note that the usage `orElseThrow()` method which returns value if present otherwise throws an exception. In the above we have used the Optional `orElseThrow()` method with a lambda expression.
+Note that the usage ``orElseThrow()`` method which returns value if present otherwise throws an exception. In the above we have used the Optional ``orElseThrow()`` method with a lambda expression.
 
 ## Usage of Java 8 Optional API in Controller Layer
-Let's assume, UserService Interface in injected in UserController class then we can use UserService interface methods in UserController directly.
+Let's assume, `UserService `Interface in injected in `UserController `class then we can use `UserService `interface methods in UserController directly.
 
 In this example, note that the usage `isPresent()` method of Optional Class used.
 
