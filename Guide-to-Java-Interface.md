@@ -17,16 +17,8 @@ There are mainly three reasons to use interface. They are given below.
 * It is used to achieve abstraction.
 * By interface, we can support the functionality of multiple inheritance.
 * It can be used to achieve loose coupling.
-Understanding relationship between classes and interfaces via diagram
-diagram here
-
-As shown in the figure given below, a class extends another class, an interface extends another interface but a class implements an interface.
-
-## Multiple inheritance in Java by Interface
-If a class implements multiple interfaces, or an interface extends multiple interfaces i.e. known as multiple inheritance.
-
-diagram here
-
+Understanding relationship between classes and interfaces via diagram and multiple inheritance in Java by Interface
+Diagram here
 Code for interface not for implementation
 
 Interfaces are just contracts or signatures and they don't know anything about implementations.
@@ -188,7 +180,7 @@ The motorbike is slowing down.
 Turning the vehice alarm on.
 Turning the vehicle alarm off.
 228
-## Multiple Interface Inheritance Rules
+### Multiple Interface Inheritance Rules
 We know that Java allows classes to implement multiple interfaces, it’s important to know what happens when a class implements several interfaces that define the same default methods.
 
 To better understand this scenario, let’s define a new Alarm interface.
@@ -203,7 +195,7 @@ public interface Alarm {
  }
 }
 ```
-Now, let Car class implement two interfaces Vehicle and Alaram. The source code for same is 
+Now, let `Car` class implement two interfaces `Vehicle` and `Alaram`. The source code for same is 
 ```java
 public class MultiAlarmCar implements Vehicle, Alarm {
 
@@ -246,7 +238,7 @@ public String turnAlarmOff() {
 ```
 We can also have our class use the default methods of one of the interfaces.
 
-Let’s see an example that uses the default methods from the Vehicle interface:
+Let’s see an example that uses the default methods from the `Vehicle` interface:
 ```java
 @Override
 public String turnAlarmOn() {
@@ -259,7 +251,7 @@ public String turnAlarmOff() {
 }
 
 ```
-Similarly, we can have the class use the default methods defined within the Alarminterface:
+Similarly, we can have the class use the default methods defined within the Alarm interface:
 ```java
 @Override
 public String turnAlarmOn() {
