@@ -90,14 +90,14 @@ public class DayEnumTest {
 ```
 
 The output is:
-`
+```
 Mondays are bad.
 Midweek days are so-so.
 Fridays are better.
 Weekends are best.
 Weekends are best.
 This is Monday
-`
+```
 **Key points about Enum**
 1. Enums cannot extend: All enums implicitly extend java.lang.Enum. Because a class can only extend one parent, the Java language does not support multiple inheritance of state, and therefore an enum cannot extend anything else.
 
@@ -113,7 +113,85 @@ public enum EnumAbstractMethod {
         public String makeNoise() { return "WOOF!"; }
     };
 	
-	public abstract String makeNoise();
+     public abstract String makeNoise();
+}
+```
+### Define an enum inside a Class
+Example:
+
+```java
+public class SimpleEnumExample {
+   enum Days{
+       SUNDAY, MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY;
+   }
+}
+```
+### Enums in if-else if Statements
+Example:
+```java
+package springframework.guru.enumexample;
+
+public class EnumInIfStatement {
+
+   public String enumInIf(Days day) {
+       if(day == Days.SUNDAY) {
+           return "Its Sunday :-)";
+       }else if (day == Days.MONDAY) {
+           return "Its Monday :*--(";
+       }else if (day == Days.TUESDAY) {
+           return "Its Tuesday :*-(";
+       }else if (day == Days.WEDNESDAY) {
+           return "Its Wednesday :*(";
+       }else if (day == Days.THURSDAY) {
+           return "Its Thursday :)";
+       }else if (day == Days.FRIDAY) {
+           return "Its Friday ;-D";
+       }else {
+           return "Its Saturday :=D";
+       }
+   }
+}
+```
+### Enums in switch Statements
+```java
+package springframework.guru.enumexample;
+
+public class EnumInSwitchStatement {
+   public String enumInSwitch(Days day) {
+       switch(day) {
+           case SUNDAY:
+               return "Its Sunday!!";
+           case MONDAY:
+               return "Its Monday";
+           case TUESDAY:
+               return "Its Tuesday";
+           case WEDNESDAY:
+               return "Its Wednesday";
+           default:
+               return "Rest of the week....";
+       }
+   }
+}
+```
+### How to Iterate over an Enum
+```java
+package springframework.guru.enumexample;
+
+import java.util.ArrayList;
+
+public class EnumIteration {
+   enum Days{
+       SUNDAY, MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY;
+   }
+
+   public ArrayList<String> enumIteration() {
+       Days[] days = Days.values();
+       ArrayList<String> stringDay = new ArrayList<String>();
+       for (Days day : days) {
+           stringDay.add(day.toString());
+       }
+       return stringDay;
+   }
 }
 ```
 ## Enum Types Example in Real Time Projects
@@ -172,7 +250,7 @@ public interface StatusType {
     public String getReasonPhrase();
 }
 ```
-Let's create enum Status and which implements `StatusType` interface and also contains nested enum.
+Let's create enum `Status` and which implements `StatusType` interface and also contains nested enum.
 ```java
 public enum Status implements StatusType {
 
