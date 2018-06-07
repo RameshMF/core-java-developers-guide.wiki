@@ -322,7 +322,7 @@ public class TestJava8Interface {
  }
 }
 ```
-### Important points about interface
+### Summary
 
 * We can’t create an instance(interface can’t be instantiated) of interface but we can make reference of it that refers to the Object of its implementing class.
 * A class can implement more than one interface.
@@ -331,3 +331,4 @@ public class TestJava8Interface {
 * All the methods are public and abstract. And all the fields are public, static, and final.
 * It is used to achieve multiple inheritance.
 * It is used to achieve loose coupling.
+* From Java 8 onwards Interface can contain static and default methods. In java 9 Interface contains private methods.
