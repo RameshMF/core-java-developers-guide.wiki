@@ -112,9 +112,13 @@ Output :
 
 BMW
 The car is speeding up.
+
 The car is slowing down.
+
 Turning the vehice alarm on.
+
 Turning the vehicle alarm off.
+
 228
 
 Now, we write two implementations for `Vehicle` interface and test the `default methods` behavior.
