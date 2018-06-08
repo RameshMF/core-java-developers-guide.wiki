@@ -254,6 +254,7 @@ private static void iterateDemo() {
 	list.forEach(str -> System.out.println(" only forward direction ---" + str));
 }
 ```
+## Traverse the list in either direction using ListIterator interface
 An iterator for lists that allows the programmer to traverse the list in either direction, modify the list during iteration, and obtain the iterator's current position in the list. A ListIterator has no current element; its cursor position always lies between the element that would be returned by a call to previous() and the element that would be returned by a call to next().
 ```java
 // listOperation example
