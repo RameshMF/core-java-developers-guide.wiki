@@ -27,8 +27,10 @@ The important points about Java ArrayList class are:
 * Java ArrayList class is non-synchronized.
 * Java ArrayList allows random access because array works at the index basis.
 * In Java ArrayList class, manipulation is slow because a lot of shifting needs to be occurred if any element is removed from the array list.
-* Hierarchy of ArrayList class
-* As shown in above diagram, Java ArrayList class extends AbstractList class which implements List interface. The List interface extends Collection and Iterable interfaces in hierarchical order.
+
+### Hierarchy of ArrayList class
+
+As shown in above diagram, Java ArrayList class extends AbstractList class which implements List interface. The List interface extends Collection and Iterable interfaces in hierarchical order.
 
 diagram here
 
