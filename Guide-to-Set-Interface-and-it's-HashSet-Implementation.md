@@ -56,7 +56,7 @@ public class SetInterfaceHashImpl {
 		System.out.println(set.toString());
 	}
 }
-``
+```
 Output :
 ```
 [null]
