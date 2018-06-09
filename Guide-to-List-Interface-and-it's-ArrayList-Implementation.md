@@ -2,7 +2,7 @@ In this guide, we’re going to take a look at `ArrayList` class from Java Colle
 
 In this guide, JDK 8 features are used to loop over the list of elements.
 
-What will we learn?
+## What will we learn?
 
 * List interface Overview 
 * ArrayList class Overview
