@@ -18,8 +18,9 @@ Let's see the simple code to convert int to String in java.
 ```java
 int i=10;  
 String s=String.valueOf(i);//Now it will return "10"  
-Let's see the simple example of converting String to int in java.
 ```
+Let's see the simple example of converting String to int in java.
+
 
 ```java
 public class IntToStringExample1{  
