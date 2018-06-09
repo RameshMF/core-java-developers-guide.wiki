@@ -30,3 +30,30 @@ public class LongToStringExample1{
 ```
 9993939399
 ```
+
+### 2) Long.toString()
+The Long.toString() method converts long to String. The toString() is the static method of Long class. The signature of toString() method is given below:
+```java
+public static String toString(long i) 
+``` 
+### Java long to String Example using Long.toString()
+Let's see the simple code to convert long to String in java using Long.toString() method.
+```java
+long i=9993939399L;  
+String s=Long.toString(i);//Now it will return "9993939399"  
+```
+Let's see the simple example of converting long to String in java.
+```java
+public class LongToStringExample2{  
+	public static void main(String args[]){  
+		long i=9993939399L;  
+		String s=Long.toString(i);  
+		System.out.println(s);  
+	}
+}  
+```
+
+### Output:
+```
+9993939399
+```
