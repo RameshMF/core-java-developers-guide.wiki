@@ -4,6 +4,7 @@ What will you learn?
 * Rules to make a class immutable.
 * Real World examples
 * What are the advantages of immutability?
+* Example how to make class Immutable ?
 * Immutable class with the mutable field in it.
 * Immutable class with collections as a field in it.
 ### Definition
@@ -55,6 +56,9 @@ Some famous immutable classes in the Standard API:
 * Once created the state of the immutable object can not be changed so there is no possibility of them getting into an inconsistent state.
 * The references to the immutable objects can be easily shared or cached without having to copy or clone them as there state can not be changed ever after construction.
 * The best use of the immutable objects is as the keys of a map.
+
+### Example how to make class Immutable
+Let's apply above rules and make the **Complex** class as Immutable class.
 ```java
 public final class Complex {
 	private final double re;
