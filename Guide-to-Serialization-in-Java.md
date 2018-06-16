@@ -10,15 +10,12 @@ It is mainly used in Hibernate, RMI, JPA, EJB and JMS technologies.
 
 **Advantage:** It is mainly used to travel object's state on the network (known as marshaling).
 ![](https://www.javatpoint.com/images/core/java-serialization.png)
-### java.io.Serializable interface
+## java.io.Serializable interface
 Serializable is a marker interface (has no data member and method). It is used to "mark" java classes so that objects of these classes may get certain capability.
 The String class and all the wrapper classes implements java.io.Serializable interface by default.
 Example:
 ```java
 class Employee implements Serializable {
-	/**
-	 * 
-	 */
 	private static final long serialVersionUID = 1L;
 	private int id;
 	private String name;
@@ -51,7 +48,7 @@ class Employee implements Serializable {
 ```
 In the above example, Employee class implements Serializable interface. Now its objects can be converted into stream.
 ### ObjectOutputStream class
-The ObjectOutputStream class is used to write primitive data types and Java objects to an OutputStream. Only objects that support the java.io.Serializable interface can be written to streams.
+The **ObjectOutputStream** class is used to write primitive data types and Java objects to an **OutputStream**. Only objects that support the `java.io.Serializable` interface can be written to streams.
 **Example of Java Serialization**
 In this example, we are going to serialize the object of Employee class. The **writeObject()** method of **ObjectOutputStream** class provides the functionality to serialize the object. We are saving the state of the object in the file named **employees.txt**.
 ```java
@@ -77,9 +74,6 @@ public class Serialization {
 }
 
 class Employee implements Serializable {
-	/**
-	 * 
-	 */
 	private static final long serialVersionUID = 1L;
 	private int id;
 	private String name;
@@ -101,7 +95,7 @@ class Employee implements Serializable {
 	}
 }
 ```
-### Deserialization in java
+## Deserialization in java
 Deserialization is the process of reconstructing the object from the serialized state.It is the reverse operation of serialization.
 ### ObjectInputStream class
 An ObjectInputStream deserializes objects and primitive data written using an ObjectOutputStream.
@@ -133,9 +127,6 @@ public class DeSerializationExample {
 }
 
 class Employee implements Serializable {
-	/**
-	 * 
-	 */
 	private static final long serialVersionUID = 1L;
 	private int id;
 	private String name;
@@ -157,7 +148,7 @@ class Employee implements Serializable {
 	}
 }
 ```
-### Java Serialization with Inheritance (IS-A Relationship)
+## Java Serialization with Inheritance (IS-A Relationship)
 If a class implements serializable then all its subclasses will also be serializable. Let's see the example given below:
 ```java
 public class SerializationWithInheritance {
@@ -219,8 +210,8 @@ class Employee1 extends Person{
 }
 ```
 Now you can serialize the Employee class object that extends the Person class which is Serializable. Parent class properties are inherited to subclasses so if parent class is Serializable, subclass would also be.
-### Java Serialization with Aggregation (HAS-A Relationship)
-If a class has a referetoe of another class, all the references must be Serializable otherwise serialization process will not be performed. In such case, NotSerializableException is thrown at runtime.
+## Java Serialization with Aggregation (HAS-A Relationship)
+If a class has a reference to another class, all the references must be Serializable otherwise serialization process will not be performed. In such case, NotSerializableException is thrown at runtime.
 Example:
 ```java
 public class SerializationWithAggregation {
@@ -328,7 +319,7 @@ In the above example, Address class is serialized so we can serialize the instan
 ```
 Important: All the objects within an object must be Serializable.
 ```
-### Java Serialization with static data member
+## Java Serialization with static data member
 If there is any static data member in a class, it will not be serialized because static is the part of class not object.
 Example:
 ```java
@@ -363,9 +354,6 @@ public class SerializationWithStaticDataMember {
 }
 
 class Employee2 implements Serializable {
-	/**
-	 * 
-	 */
 	private static final long serialVersionUID = 1L;
 	private int id;
 	private String name;
@@ -394,7 +382,7 @@ class Employee2 implements Serializable {
 ```
 **Java Serialization with array or collection**
 ```
-Rule: In case of array or collection, all the objects of array or collection must be serializable. If any object is not serialiizable, serialization will be failed.
+**Rule:** In case of array or collection, all the objects of array or collection must be serializable. If any object is serializable, serialization will be failed.
 ```
 ### Externalizable in java
 The Externalizable interface provides the facility of writing the state of an object into a byte stream in compress format. It is not a marker interface.
