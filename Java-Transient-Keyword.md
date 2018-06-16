@@ -44,6 +44,7 @@ class Employee implements Serializable {
 ```
 Now write the code to serialize and deserialize the object.
 In the example, **serilizeProcessing()** and **deSerilizeProcessing()** private methods perform serialization and deserialization.
+```java
 public class SerializationWithTransient {
 
 	public static void main(String[] args) throws IOException, ClassNotFoundException {
@@ -77,6 +78,6 @@ public class SerializationWithTransient {
 	
 }
 ```
-As you can see, printing age of the student returns 0 because the value of age was not serialized.
+
 
 
