@@ -46,11 +46,37 @@ class Employee implements Serializable {
 	}
 }
 ```
-In the above example, Employee class implements Serializable interface. Now its objects can be converted into stream.
+In the above example, **Employee** class implements **Serializable** interface. Now its objects can be converted into stream.
 ### ObjectOutputStream class
 The **ObjectOutputStream** class is used to write primitive data types and Java objects to an **OutputStream**. Only objects that support the `java.io.Serializable` interface can be written to streams.
 **Example of Java Serialization**
 In this example, we are going to serialize the object of Employee class. The **writeObject()** method of **ObjectOutputStream** class provides the functionality to serialize the object. We are saving the state of the object in the file named **employees.txt**.
+Let's create a class Employee which implements Serializable interface.
+```java
+class Employee implements Serializable {
+	private static final long serialVersionUID = 1L;
+	private int id;
+	private String name;
+
+	public int getId() {
+		return id;
+	}
+
+	public void setId(int id) {
+		this.id = id;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+}
+```
+Now write the code to serialize and deserialize the object.
+In the example, **serilizeProcessing()** private methods perform serialization.
 ```java
 public class Serialization {
 
@@ -73,27 +99,6 @@ public class Serialization {
 
 }
 
-class Employee implements Serializable {
-	private static final long serialVersionUID = 1L;
-	private int id;
-	private String name;
-
-	public int getId() {
-		return id;
-	}
-
-	public void setId(int id) {
-		this.id = id;
-	}
-
-	public String getName() {
-		return name;
-	}
-
-	public void setName(String name) {
-		this.name = name;
-	}
-}
 ```
 ## Deserialization in java
 Deserialization is the process of reconstructing the object from the serialized state.It is the reverse operation of serialization.
