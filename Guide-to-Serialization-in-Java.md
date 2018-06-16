@@ -1,6 +1,6 @@
 To `serialize` an object means to convert its state to a byte stream so that the byte stream can be reverted back into a copy of the object. A Java object is `serializable` if its class or any of its superclasses implements either the `java.io.Serializable` interface or its subinterface, `java.io.Externalizable`. 
 
-In other worlds Serialization in Java is a mechanism of writing the state of an object into a byte stream.
+**Serialization** in Java is a mechanism of writing the state of an object into a byte stream.
 
 **Deserialization** is the process of converting the serialized form of an object back into a copy of the object.
 
@@ -387,7 +387,8 @@ class Employee2 implements Serializable {
 ```
 **Java Serialization with array or collection**
 ```
-**Rule:** In case of array or collection, all the objects of array or collection must be serializable. If any object is serializable, serialization will be failed.
+**Rule:** In case of array or collection, all the objects of array or collection must be serializable.
+ If any object is serializable, serialization will be failed.
 ```
 ### Externalizable in java
 The Externalizable interface provides the facility of writing the state of an object into a byte stream in compress format. It is not a marker interface.
