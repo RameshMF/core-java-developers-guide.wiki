@@ -1,5 +1,6 @@
 ```
-Important: The serialVersionUID have to match during the serialization and deserialization process.
+Important: The serialVersionUID have to match during the serialization 
+           and deserialization process.
 ```
 The `serialVersionUID` is used as a **version control** in a `Serializable` class. If you do not explicitly declare a `serialVersionUID`, JVM will do it for you automatically, based on various aspects of your Serializable class, as described in the [Java(TM) Object Serialization Specification](https://docs.oracle.com/javase/1.5.0/docs/api/java/io/Serializable.html).
 
