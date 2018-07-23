@@ -5,13 +5,33 @@ In this guide, we see the Implementation of LinkedList class using examples.
 
 1. Overview of LinkedList class
 1. Add elements LinkedList API's with Examples
-1. Remove elements LinkedList API's with Examples
-1. Retrieve elements LinkedList API's with Examples
-1. Search elements LinkedList API's with Examples
-1. Iterate LinkedList using Java 8 forEach() method
-1. Difference between ArrayList and LinkedList
+* add(String element)
+* add(int index, String element)
+* addFirst(String e)
+* addLast(String e)
+* addAll(Collection<? extends String> c)
 
-## Overview of LinkedList class
+3. Remove elements LinkedList API's with Examples
+* removeFirst()
+* removeLast()
+* remove(Object o)
+* removeIf(Predicate<? super String> filter)
+* clear()
+4. Retrieve elements LinkedList API's with Examples
+* getFirst()
+* getLast()
+* get(int index)
+
+5. Search elements LinkedList API's with Examples
+* contains(Object o)
+* indexOf(Object o)
+* lastIndexOf(Object o)
+6. Iterate LinkedList using Java 8 forEach() method
+* forEach(Consumer<? super String> action)
+* Iterator<String> java.util.AbstractSequentialList.iterator()
+7. Difference between ArrayList and LinkedList
+
+## 1. Overview of LinkedList class
 Java LinkedList class uses doubly linked list to store the elements. It provides a linked-list data structure. It inherits the AbstractList class and implements List and Deque interfaces.
 
 **The important points about Java LinkedList are:**
@@ -22,7 +42,7 @@ Java LinkedList class uses doubly linked list to store the elements. It provides
 * The LinkedList class implements Queue and Deque interfaces. Therefore, It can also be used as a Queue, Deque or Stack.
 * Java LinkedList is not thread-safe. You must explicitly synchronize concurrent modifications to the LinkedList in a multi-threaded environment.
 
-## Add elements LinkedList API's with Examples
+## 2. Add elements LinkedList API's with Examples
 
 Let's discuss adding elements to LinkedList using different methods.
 ```java
@@ -72,7 +92,7 @@ secondList.add("Walt");
 linkedList.addAll(secondList);
 System.out.println("After addAll(secondList) : " + linkedList);
 ```
-## Remove elements LinkedList API's with Examples
+## 3. Remove elements LinkedList API's with Examples
 
 Let's first create LinkedList with few fruits and then use remove methods to remove fruits from LinkedList.
 ```java
@@ -116,7 +136,7 @@ Removes all of the elements from this list. The list will be empty after this ca
 fruitList.clear();
 System.out.println("Cleared the LinkedList => " + fruitList);
 ```
-## Retrieve elements LinkedList API's with Examples
+## 4. Retrieve elements LinkedList API's with Examples
 
 A LinkedList containing Stock Prices of a company for the last 6 days
 ```java
@@ -147,7 +167,7 @@ Getting the element at a given position in the LinkedList
  Double stockPriceOn3rdDay = stockPrices.get(2);
  System.out.println("Stock Price on 3rd Day : " + stockPriceOn3rdDay);
 ```
-## Search elements LinkedList API's with Examples
+## 5. Search elements LinkedList API's with Examples
 
 Let's create list of employees and apply LinkedList search methods.
 ```java
@@ -179,8 +199,10 @@ System.out.println("lastIndexOf \"David\" : " + employees.lastIndexOf("David"));
 System.out.println("lastIndexOf \"Bob\" : " + employees.lastIndexOf("Bob"));
 ```
 
-## Iterate LinkedList using Java 8 forEach() method
+## 6. Iterate LinkedList using Java 8 forEach() method
 Let's create an example to list number of customers and maintain the insertion order.
+### forEach(Consumer<? super String> action)
+Performs the given action for each element of the Iterable until all elements have been processed or the action throws an exception. Unless otherwise specified by the implementing class, actions are performed in the order of iteration (if an iteration order is specified). Exceptions thrown by the action are relayed to the caller.
 
 ```java
 public class ListInterfaceLinkedListImpl {
@@ -200,8 +222,7 @@ public class ListInterfaceLinkedListImpl {
 	
 	
 }
-```
-```java
+
 class Customer{
 	private int id;
 	private String name;
@@ -224,3 +245,16 @@ class Customer{
 	}
 }
 ```
+### Iterator<String> java.util.AbstractSequentialList.iterator()
+Returns an iterator over the elements in this list (in proper sequence).
+
+This implementation merely returns a list iterator over the list.
+
+```java
+Iterator<Customer> customerIterator= listOfCustomer .iterator();
+while (customerIterator.hasNext()) {
+	Customer customer= customerIterator.next();
+	System.out.println(customer.getName);
+}
+```
+## 7. Difference Between ArrayList and LinkedList
