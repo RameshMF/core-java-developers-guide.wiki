@@ -3,13 +3,13 @@ In this guide, we see the Implementation of LinkedList class using examples.
 
 ## What will we learn?
 
-* Overview of LinkedList class
-
-* LinkedList Implementation with examples
-
-* 
-
-* Difference between ArrayList and LinkedList
+1. Overview of LinkedList class
+1. Add elements LinkedList API's with Examples
+1. Remove elements LinkedList API's with Examples
+1. Retrieve elements LinkedList API's with Examples
+1. Search elements LinkedList API's with Examples
+1. Iterate LinkedList using Java 8 forEach() method
+1. Difference between ArrayList and LinkedList
 
 ## Overview of LinkedList class
 Java LinkedList class uses doubly linked list to store the elements. It provides a linked-list data structure. It inherits the AbstractList class and implements List and Deque interfaces.
@@ -22,19 +22,22 @@ Java LinkedList class uses doubly linked list to store the elements. It provides
 * The LinkedList class implements Queue and Deque interfaces. Therefore, It can also be used as a Queue, Deque or Stack.
 * Java LinkedList is not thread-safe. You must explicitly synchronize concurrent modifications to the LinkedList in a multi-threaded environment.
 
-## Create LinkedList Examples
-1. Creating a LinkedList
+## Add elements LinkedList API's with Examples
+
+Let's discuss adding elements to LinkedList using different methods.
 ```java
 LinkedList<String> linkedList = new LinkedList<>();
 ```
-Adding new elements to the end of the LinkedList using add() method.
+### add(String element)
+Adding new elements to the end of the LinkedList using _add()_ method.
 ```java
 LinkedList<String> linkedList = new LinkedList<>();
 linkedList.add("A");
 linkedList.add("B");
 linkedList.add("C");
 ```
-Adding an element at the specified position in the LinkedList
+### add(int index, String element)
+Adding an element at the specified position in the LinkedList using index method - _add(index, element)_
 ```java
 LinkedList<String> linkedList = new LinkedList<>();
 linkedList.add("A");
@@ -43,12 +46,14 @@ linkedList.add("C");
 linkedList.add(3, "L");
 System.out.println("After add(3, \"D\") : " + linkedList);
 ```
-Adding an element at the beginning of the LinkedList
+### addFirst(String e)
+Adding an element at the beginning of the LinkedList using _addFirst()_ method
 ```java
 LinkedList<String> linkedList = new LinkedList<>();
 linkedList.addFirst("R");
 ````
-Adding an element at the end of the LinkedList (This method is equivalent to the add() method)
+### addLast(String e)
+Adding an element at the end of the LinkedList using _addLast()_ method
 ```java
 LinkedList<String> linkedList = new LinkedList<>();
 linkedList.add("A");
@@ -58,6 +63,7 @@ linkedList.add(3, "L");
 linkedList.addLast("J");
 System.out.println("After addLast(\"F\") : " + linkedList);
 ```
+### addAll(Collection<? extends String> c)
 Adding all the elements from an existing collection to the end of the LinkedList
 ```
 List<String> secondList= new ArrayList<>();
@@ -66,8 +72,114 @@ secondList.add("Walt");
 linkedList.addAll(secondList);
 System.out.println("After addAll(secondList) : " + linkedList);
 ```
+## Remove elements LinkedList API's with Examples
 
-## LinkedList Implementation with Examples
+Let's first create LinkedList with few fruits and then use remove methods to remove fruits from LinkedList.
+```java
+LinkedList<String> fruitList = new LinkedList<>();
+
+fruitList.add("Apple");
+fruitList.add("banana");
+fruitList.add("mango");
+fruitList.add("Pinaple");
+
+System.out.println("Initial LinkedList = " + fruitList);
+```
+### removeFirst()
+Remove the first element in the LinkedList. Throws NoSuchElementException if the LinkedList is empty.
+```java
+String element = fruitList.removeFirst();   
+System.out.println("Removed the first element " + element + " => " + fruitList);
+```
+### removeLast()
+Remove the last element in the LinkedList.Throws NoSuchElementException if the LinkedList is empty
+```java
+element = fruitList.removeLast();    
+System.out.println("Removed the last element " + element + " => " + fruitList);
+```
+### remove(Object o)
+Remove the first occurrence of the specified element from the LinkedList
+boolean isRemoved = fruitList.remove("banana");
+if(isRemoved) {
+	System.out.println("Removed banana => " + fruitList);
+}
+
+### removeIf(Predicate<? super String> filter)
+Removes all of the elements of this collection that satisfy the given predicate. Errors or runtime exceptions thrown during iteration or by the predicate are relayed to the caller.
+```java
+fruitList.removeIf(programmingLanguage -> programmingLanguage.startsWith("C"));
+System.out.println("Removed elements starting with C => " + fruitList);
+```
+### clear()
+Removes all of the elements from this list. The list will be empty after this call returns.
+```java
+fruitList.clear();
+System.out.println("Cleared the LinkedList => " + fruitList);
+```
+## Retrieve elements LinkedList API's with Examples
+
+A LinkedList containing Stock Prices of a company for the last 6 days
+```java
+        LinkedList<Double> stockPrices = new LinkedList<>();
+
+        stockPrices.add(45.00);
+        stockPrices.add(51.00);
+        stockPrices.add(62.50);
+        stockPrices.add(42.75);
+        stockPrices.add(36.80);
+        stockPrices.add(68.40);
+```
+### getFirst()
+Returns the first element in this list.
+```java
+  Double firstElement = stockPrices.getFirst();
+  System.out.println("Initial Stock Price : " + firstElement);
+```
+### getLast()
+Returns the last element in this list.
+```java
+ Double lastElement = stockPrices.getLast();
+ System.out.println("Current Stock Price : " + lastElement);
+```
+### get(int index)
+Getting the element at a given position in the LinkedList
+```java
+ Double stockPriceOn3rdDay = stockPrices.get(2);
+ System.out.println("Stock Price on 3rd Day : " + stockPriceOn3rdDay);
+```
+## Search elements LinkedList API's with Examples
+
+Let's create list of employees and apply LinkedList search methods.
+```java
+LinkedList<String> employees = new LinkedList<>();
+
+employees.add("John");
+employees.add("David");
+employees.add("Lara");
+employees.add("Chris");
+employees.add("Steve");
+employees.add("David");
+````
+### contains(Object o)
+
+Check if the LinkedList contains an element
+```java
+System.out.println("Does Employees LinkedList contain \"Lara\"? : " + employees.contains("Lara"));
+```
+### indexOf(Object o)
+Find the index of the first occurrence of an element in the LinkedList
+```java
+System.out.println("indexOf \"Steve\" : " + employees.indexOf("Steve"));
+System.out.println("indexOf \"Mark\" : " + employees.indexOf("Mark"));
+```
+### lastIndexOf(Object o)
+Find the index of the last occurrence of an element in the LinkedList
+```java
+System.out.println("lastIndexOf \"David\" : " + employees.lastIndexOf("David"));
+System.out.println("lastIndexOf \"Bob\" : " + employees.lastIndexOf("Bob"));
+```
+
+## Iterate LinkedList using Java 8 forEach() method
 Let's create an example to list number of customers and maintain the insertion order.
 
 ```java
