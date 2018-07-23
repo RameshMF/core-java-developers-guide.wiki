@@ -1,4 +1,3 @@
-# Guide to Set Interface and it's HashSet Implementation
 In this guide, we’re going to take a look at HashSet class from Java Collections Framework.
 
 In this guide, JDK 8 features are used to loop over the list of elements.
