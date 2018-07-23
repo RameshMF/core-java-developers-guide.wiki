@@ -3,32 +3,29 @@ In this guide, we see the Implementation of LinkedList class using examples.
 
 ## What will we learn?
 
-* Overview of `LinkedList` class
+* Overview of LinkedList class
 
-* Hierarchy of `LinkedList` class
+* LinkedList Implementation with examples
 
-* Demonstrate `LinkedList` Implementation with examples
+* 
 
-* Difference between `ArrayList` and `LinkedList`
+* Difference between ArrayList and LinkedList
 
 ## Overview of LinkedList class
-Java `LinkedList` class uses doubly linked list to store the elements. It provides a linked-list data structure. It inherits the `AbstractList` class and implements `List` and `Deque` interfaces.
+Java LinkedList class uses doubly linked list to store the elements. It provides a linked-list data structure. It inherits the AbstractList class and implements List and Deque interfaces.
 
 **The important points about Java LinkedList are:**
 
-* Java `LinkedList` class can contain duplicate elements.
-* Java `LinkedList` class maintains insertion order.
-* Java `LinkedList` class is non synchronized.
-* In Java `LinkedList` class, manipulation is fast because no shifting needs to be occurred.
-* Java `LinkedList` class can be used as list, stack or queue.
+* Java LinkedList class can contain duplicate elements.
+* Java LinkedList class maintains insertion order.
+* In Java LinkedList class, manipulation is fast because no shifting needs to be occurred.
+* The LinkedList class implements Queue and Deque interfaces. Therefore, It can also be used as a Queue, Deque or Stack.
+* Java LinkedList is not thread-safe. You must explicitly synchronize concurrent modifications to the LinkedList in a multi-threaded environment.
 
-### Hierarchy of LinkedList class
 
-As shown in above diagram, Java `LinkedList` class extends `AbstractSequentialList` class and implements `List` and `Deque` interfaces.
+## LinkedList Implementation with Examples
+Let's create an example to list number of customers and maintain the insertion order.
 
-diagram here
-
-## Demonstrate LinkedList Implementation with examples
 ```java
 public class ListInterfaceLinkedListImpl {
 
@@ -47,7 +44,8 @@ public class ListInterfaceLinkedListImpl {
 	
 	
 }
-
+```
+```java
 class Customer{
 	private int id;
 	private String name;
