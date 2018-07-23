@@ -5,12 +5,27 @@ In this guide, JDK 8 features are used to loop over the list of elements.
 
 ## What will we learn?
 
-* Set interface Overview 
-* HashSet class Overview
-* Demonstrate with an example how the Set contains duplicates and null values?
-* How to perform bulk operations using Set?
-* Three ways to iterate the Set collection
-* How to make HashSet thread safe?
+1. Set interface Overview 
+2. HashSet class Overview
+3. Create a HashSet and Adding new Elements Example
+4. HashSet remove API's with Example
+* remove(Object o)
+* removeAll(Collection<?> c)
+* removeIf(Predicate<? super Integer> filter)
+* clear()
+5. Demonstration of How the Set contains duplicates and null values?
+6. HashSet Bulk Operations API's with Examples
+* addAll()
+* retainAll()
+* containsAll()
+* removeAll()
+7. Iterating over a HashSet
+* iterator()
+* Advance for() loop
+* forEachRemaining()
+* forEach()
+8. HashSet with User defined objects
+9. How to make HashSet thread safe?
 ## Set interface Overview
 * The Set interface contains only methods inherited from Collection interface and adds the restriction that duplicate elements are prohibited.
 * A Set that contains no duplicate elements. More formally, sets contain no pair of elements e1 and e2 such that e1.equals(e2), and at most one null element.
@@ -320,9 +335,10 @@ Output
 ## How to make HashSet thread safe?
 This class implementation is not synchronized so it is not thread-safe. If multiple threads access a hash set concurrently, and at least one of the threads modifies the set, it must be synchronized externally.HashSet must be synchronized externally.
 Example :
-java
+```java
 // HashSet is not synchronized
 private static void synchronizedHashSetDemo() {
 	Set<String> set = new HashSet<>();
 	Set<String> synchronizedSet = Collections.synchronizedSet(set);
 }
+```
