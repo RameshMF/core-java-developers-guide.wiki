@@ -26,9 +26,96 @@ Java HashSet class is used to create a collection that uses a hash table for sto
 * Difference between List and Set
 * List can contain duplicate elements whereas Set contains unique elements only.
 
-### Hierarchy of HashSet class
-The HashSet class extends AbstractSet class which implements Set interface. **The Set interface inherits Collection and Iterable interfaces in hierarchical order.**
+## Create a HashSet and Adding new Elements Example
 
+The example below shows how to create a HashSet using the HashSet() constructor, and add new elements to it using the add() method.
+
+```java
+// Creating a HashSet
+Set<String> daysOfWeek = new HashSet<>();
+
+// Adding new elements to the HashSet
+daysOfWeek.add("Monday");
+daysOfWeek.add("Tuesday");
+daysOfWeek.add("Wednesday");
+daysOfWeek.add("Thursday");
+daysOfWeek.add("Friday");
+daysOfWeek.add("Saturday");
+daysOfWeek.add("Sunday");
+
+// Adding duplicate elements will be ignored
+daysOfWeek.add("Monday");
+
+System.out.println(daysOfWeek);
+```
+Creating HashSet from Collection Example
+```java
+List<Integer> list = new ArrayList<>();
+list.add(5);
+list.add(10);
+list.add(15);
+list.add(20);
+list.add(25);
+
+List<Integer> list2 = new ArrayList<>();
+list2.add(3);
+list2.add(6);
+list2.add(9);
+list2.add(12);
+list2.add(15);
+
+// Creating a HashSet from another collection (ArrayList)
+Set<Integer> set = new HashSet<>(list);
+
+// Adding all the elements from an existing collection to a HashSet
+set.addAll(list2);
+
+System.out.println(set);
+```
+## HashSet remove API's with Example
+### remove()
+Remove an element from a HashSet (The remove() method returns false if the element does not exist in the HashSet)
+```java
+Set<Integer> numbers = new HashSet<>();
+numbers.add(2);
+numbers.add(3);
+numbers.add(4);
+numbers.add(5);
+numbers.add(6);
+numbers.add(7);
+numbers.add(8);
+numbers.add(9);
+numbers.add(10);
+
+System.out.println("numbers : " + numbers);
+
+boolean isRemoved = numbers.remove(10);
+System.out.println("After remove(10) => " + numbers);
+
+```
+### removeAll()
+
+Remove all elements belonging to a given collection from a HashSet
+```java
+List<Integer> perfectSquares = new ArrayList<>();
+perfectSquares.add(4);
+perfectSquares.add(9);
+
+numbers.removeAll(perfectSquares);
+System.out.println("After removeAll(perfectSquares) => " + numbers);
+```
+### removeIf()
+Remove all elements matching a given predicate
+```java
+numbers.removeIf(num -> num % 2 == 0);
+System.out.println("After removeIf() => " + numbers);
+```
+### clear()
+Remove all elements from HashSet (clear it completely)
+```java
+numbers.clear();
+System.out.println("After clear() => " + numbers);
+```
 ## Demonstrate with an example how the Set contains duplicates and null values?
 java
 public class SetInterfaceHashImpl {
