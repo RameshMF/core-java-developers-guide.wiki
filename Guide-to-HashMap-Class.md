@@ -32,15 +32,16 @@ In this guide, JDK 8 features are used to loop over the map.
 9. How to store multiple values in Map?
 
 10. Java 8 forEach() method with Map
+11.Synchronizing Access to Java HashMap
 
-## Map interface Overview
+## 1. Map interface Overview
 1. A Map is an object that maps keys to values. Each key and value pair is known as an entry. Map contains only unique keys.
 2. A map cannot contain duplicate keys: Each key can map to at most one value. It models the mathematical function abstraction.
 The Java platform contains three general-purpose Map implementations: HashMap, TreeMap, and LinkedHashMap.
 
 In this guide, we will focus on the implementation of `HashMap` class.
 
-## HashMap class Overview
+## 2. HashMap class Overview
 Java HashMap class implements the map interface by using a hashtable. It inherits AbstractMap class and implements Map interface.
 
 The important points about Java `HashMap` class are:
@@ -51,7 +52,7 @@ The important points about Java `HashMap` class are:
 * It maintains no order.
 * Java HashMap is not thread-safe. You must explicitly synchronize concurrent modifications to the HashMap.
 
-## Creating a HashMap and Adding key-value pairs to it
+## 3. Creating a HashMap and Adding key-value pairs to it
 The following example shows how to create a HashMap, and add new key-value pairs to it.
 
 ```java
@@ -88,7 +89,7 @@ Map<String, Integer> numberMapping = new HashMap<>();
 // Add a new key-value pair only if the key does not exist in the HashMap, or is mapped to `null`
 numberMapping.putIfAbsent("Four", 4);
 ```
-## HashMap API's for accessing keys and modifying their associated value
+## 4. HashMap API's for accessing keys and modifying their associated value
 
 * How to check if a HashMap is empty | isEmpty()
 * How to find the size of a HashMap | size()
@@ -157,7 +158,7 @@ userCityMapping.put("Steve", "London");
 
 System.out.println("Lisa's city : " + userCityMapping.get("Steve"));
 ```
-## HashMap remove API's with Examples
+## 5. HashMap remove API's with Examples
 * Remove a key from a HashMap | remove(Object key)
 * Remove a key from a HashMap only if it is associated with a given value | remove(Object key, Object value)
 ### remove(Object key)
@@ -185,7 +186,7 @@ boolean isRemoved = husbandWifeMapping.remove("Jack", "Linda");
 System.out.println("Did Jack get removed from the mapping? : " + isRemoved);
 ```
 
-## HashMap demonstration for null keys and null values
+## 6. HashMap demonstration for null keys and null values
 ```java
 // HashMap demonstration for null keys and null values
 private static void nullKeyValueDemo() {
@@ -223,7 +224,7 @@ private static void duplicateKeyDemo() {
 	}
 }
 ```
-## How to perform range view operations in Map?
+## 7. How to perform range view operations in Map?
 The Collection view methods allow a Map to be viewed as a Collection in these three ways:
 
 * keySet — the Set of keys contained in the Map.
@@ -259,7 +260,7 @@ private static void collectionViewsDemo() {
 	}
 }
 ```
-## Different ways to iterate over Map
+## 8. Different ways to iterate over Map
 ```java
 private static void iterateMap() {
 
@@ -287,7 +288,7 @@ private static void iterateMap() {
 
 }
 ```
-## How to store multiple values in Map?
+## 9. How to store multiple values in Map?
 A multimap is like a Map but it can map each key to multiple values.
 
 Let's create a list of objects and map with the key.
@@ -301,7 +302,7 @@ private static void multmapDemo() {
 	multimap.put("key1", multiValueList);
 }
 ```
-## Java 8 forEach() method with Map
+## 10. Java 8 forEach() method with Map
 Normal way to loop a Map.
 ```java
 public static void forEachWithMap() {
@@ -339,7 +340,7 @@ public static void forEachWithMap() {
 	});
 }
 ```
-## Synchronizing Access to Java HashMap
+## 11. Synchronizing Access to Java HashMap
 
 HashMap is not synchronized, which means you cannot use it on multi-threaded Java program without external synchronization. In another word, if you share one instance of HashMap between multiple threads, each is either adding, removing or updating entries then it's possible that HashMap loss its structure and not behave as expected.
 
