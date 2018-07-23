@@ -117,8 +117,8 @@ numbers.clear();
 System.out.println("After clear() => " + numbers);
 ```
 
-## Demonstration how the Set contains duplicates and null values?
-java
+## Demonstration of How the Set contains duplicates and null values?
+```java
 public class SetInterfaceHashImpl {
 
 	public static void main(String[] args) {
@@ -144,15 +144,15 @@ public class SetInterfaceHashImpl {
 		System.out.println(set.toString());
 	}
 }
-
+```
 Output :
-
+```
 [null]
 
 [element1]
-
+```
 ## HashSet Bulk Operations API's with Examples
-java
+```java
 // Set bulk operations
 private static void bulkOperationDemo() {
 	Set<String> set = new HashSet<>();
@@ -200,15 +200,16 @@ private static void printMessage(Set<String> difference, String msg) {
 	difference.forEach(key -> System.out.println(msg + key));
 }
 ```
-Iterating over a HashSet
+## Iterating over a HashSet
 The following example shows different ways of iterating over a HashSet
 
-Iterate over a HashSet using Java 8 forEach and lambda expression.
-Iterate over a HashSet using iterator().
-Iterate over a HashSet using iterator() and Java 8 forEachRemaining() method.
-Iterate over a HashSet using simple for-each loop.
+* Iterate over a HashSet using Java 8 forEach and lambda expression.
+* Iterate over a HashSet using iterator().
+* Iterate over a HashSet using iterator() and Java 8 forEachRemaining() method.
+* Iterate over a HashSet using simple for-each loop.
 
 ### iterator()
+```java
 Set<String> list = new HashSet<>();
 list.add("element 1");
 list.add("element 2");
