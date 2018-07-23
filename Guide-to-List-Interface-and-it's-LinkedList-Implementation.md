@@ -259,74 +259,18 @@ while (customerIterator.hasNext()) {
 ```
 ## 7. Difference Between ArrayList and LinkedList
 
-<table>
-<tbody><tr><td>
-<div id="bottomnextup">
+1) ArrayList internally uses dynamic array to store the elements.	
 
-<a class="next" href="ListIterator-interface-in-collection-framework">next →</a>
-<a class="next" href="LinkedList-in-collection-framework">← prev</a>
+LinkedList internally uses doubly linked list to store the elements.
 
-</div>
-<h1 class="h1">Difference between ArrayList and LinkedList</h1>
-<p>ArrayList and LinkedList both implements List interface and maintains insertion order. Both are non synchronized classes.</p>
-<p>But there are many differences between ArrayList and LinkedList classes that are given below.</p>
+2) Manipulation with ArrayList is slow because it internally uses array. If any element is removed from the array, all the bits are shifted in memory.	
 
-<table class="alt">
-<tbody><tr><th>ArrayList</th><th>LinkedList</th></tr>
-<tr><td>1) ArrayList internally uses <strong>dynamic array</strong> to store the elements.</td><td>LinkedList internally uses <strong>doubly linked list</strong> to store the elements.</td></tr>
-<tr><td>2) Manipulation with ArrayList is <strong>slow</strong> because it internally uses array. If any element is removed from the array, all the bits are shifted in memory.</td><td>Manipulation with LinkedList is <strong>faster</strong> than ArrayList because it uses doubly linked list so no bit shifting is required in memory.</td></tr>
-<tr><td>3) ArrayList class can <strong>act as a list</strong> only because it implements List only.</td><td>LinkedList class can <strong>act as a list and queue</strong> both because it implements List and Deque interfaces.</td></tr>
-<tr><td>4) ArrayList is <strong>better for storing and accessing</strong> data.</td><td>LinkedList is <strong>better for manipulating</strong> data.</td></tr>
-</tbody></table>
+Manipulation with LinkedList is faster than ArrayList because it uses doubly linked list so no bit shifting is required in memory.
 
-<script async="" src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<!-- CM_JTP_WTC_Responsive -->
-<ins class="adsbygoogle cm_jtp_wtc_responsive" style="display: inline-block; width: 336px; height: 280px;" data-ad-client="ca-pub-4699858549023382" data-ad-slot="6746133113" data-adsbygoogle-status="done"><ins id="aswift_2_expand" style="display:inline-table;border:none;height:280px;margin:0;padding:0;position:relative;visibility:visible;width:336px;background-color:transparent;"><ins id="aswift_2_anchor" style="display:block;border:none;height:280px;margin:0;padding:0;position:relative;visibility:visible;width:336px;background-color:transparent;"><iframe width="336" height="280" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allowfullscreen="true" onload="var i=this.id,s=window.google_iframe_oncopy,H=s&amp;&amp;s.handlers,h=H&amp;&amp;H[i],w=this.contentWindow,d;try{d=w.document}catch(e){}if(h&amp;&amp;d&amp;&amp;(!d.body||!d.body.firstChild)){if(h.call){setTimeout(h,0)}else if(h.match){try{h=s.upd(h,i)}catch(e){}w.location.replace(h)}}" id="aswift_2" name="aswift_2" style="left:0;position:absolute;top:0;width:336px;height:280px;"></iframe></ins></ins></ins>
-<script>
-(adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+3) ArrayList class can act as a list only because it implements List only.	
 
-<h3 class="h2">Example of ArrayList and LinkedList in Java</h3>
-<p>Let's see a simple example where we are using ArrayList and LinkedList both.</p>
-<div class="codeblock"><div class="dp-highlighter"><div class="bar"><div class="tools"><a href="#" onclick="dp.sh.Toolbar.Command('ViewSource',this);return false;"></a><a href="#" onclick="dp.sh.Toolbar.Command('PrintSource',this);return false;"></a><a href="#" onclick="dp.sh.Toolbar.Command('About',this);return false;"></a></div></div><ol start="1" class="dp-j"><li class="alt"><span><span class="keyword">import</span><span>&nbsp;java.util.*;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></li><li class=""><span><span class="keyword">class</span><span>&nbsp;TestArrayLinked{&nbsp;&nbsp;&nbsp;&nbsp;</span></span></li><li class="alt"><span>&nbsp;<span class="keyword">public</span><span>&nbsp;</span><span class="keyword">static</span><span>&nbsp;</span><span class="keyword">void</span><span>&nbsp;main(String&nbsp;args[]){&nbsp;&nbsp;&nbsp;&nbsp;</span></span></li><li class=""><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></li><li class="alt"><span>&nbsp;&nbsp;List&lt;String&gt;&nbsp;al=<span class="keyword">new</span><span>&nbsp;ArrayList&lt;String&gt;();</span><span class="comment">//creating&nbsp;arraylist&nbsp;&nbsp;</span><span>&nbsp;&nbsp;</span></span></li><li class=""><span>&nbsp;&nbsp;al.add(<span class="string">"Ravi"</span><span>);</span><span class="comment">//adding&nbsp;object&nbsp;in&nbsp;arraylist&nbsp;&nbsp;</span><span>&nbsp;&nbsp;</span></span></li><li class="alt"><span>&nbsp;&nbsp;al.add(<span class="string">"Vijay"</span><span>);&nbsp;&nbsp;&nbsp;&nbsp;</span></span></li><li class=""><span>&nbsp;&nbsp;al.add(<span class="string">"Ravi"</span><span>);&nbsp;&nbsp;&nbsp;&nbsp;</span></span></li><li class="alt"><span>&nbsp;&nbsp;al.add(<span class="string">"Ajay"</span><span>);&nbsp;&nbsp;&nbsp;&nbsp;</span></span></li><li class=""><span>&nbsp;&nbsp;&nbsp;&nbsp;</span></li><li class="alt"><span>&nbsp;&nbsp;List&lt;String&gt;&nbsp;al2=<span class="keyword">new</span><span>&nbsp;LinkedList&lt;String&gt;();</span><span class="comment">//creating&nbsp;linkedlist&nbsp;&nbsp;</span><span>&nbsp;&nbsp;</span></span></li><li class=""><span>&nbsp;&nbsp;al2.add(<span class="string">"James"</span><span>);</span><span class="comment">//adding&nbsp;object&nbsp;in&nbsp;linkedlist&nbsp;&nbsp;</span><span>&nbsp;&nbsp;</span></span></li><li class="alt"><span>&nbsp;&nbsp;al2.add(<span class="string">"Serena"</span><span>);&nbsp;&nbsp;&nbsp;&nbsp;</span></span></li><li class=""><span>&nbsp;&nbsp;al2.add(<span class="string">"Swati"</span><span>);&nbsp;&nbsp;&nbsp;&nbsp;</span></span></li><li class="alt"><span>&nbsp;&nbsp;al2.add(<span class="string">"Junaid"</span><span>);&nbsp;&nbsp;&nbsp;&nbsp;</span></span></li><li class=""><span>&nbsp;&nbsp;&nbsp;&nbsp;</span></li><li class="alt"><span>&nbsp;&nbsp;System.out.println(<span class="string">"arraylist:&nbsp;"</span><span>+al);&nbsp;&nbsp;</span></span></li><li class=""><span>&nbsp;&nbsp;System.out.println(<span class="string">"linkedlist:&nbsp;"</span><span>+al2);&nbsp;&nbsp;</span></span></li><li class="alt"><span>&nbsp;}&nbsp;&nbsp;&nbsp;&nbsp;</span></li><li class=""><span>}&nbsp;&nbsp;&nbsp;&nbsp;</span></li></ol></div><textarea name="code" class="java" style="display: none;">import java.util.*;  
-class TestArrayLinked{  
- public static void main(String args[]){  
-   
-  List&lt;String&gt; al=new ArrayList&lt;String&gt;();//creating arraylist  
-  al.add("Ravi");//adding object in arraylist  
-  al.add("Vijay");  
-  al.add("Ravi");  
-  al.add("Ajay");  
-  
-  List&lt;String&gt; al2=new LinkedList&lt;String&gt;();//creating linkedlist  
-  al2.add("James");//adding object in linkedlist  
-  al2.add("Serena");  
-  al2.add("Swati");  
-  al2.add("Junaid");  
-  
-  System.out.println("arraylist: "+al);
-  System.out.println("linkedlist: "+al2);
- }  
-}  
-</textarea></div>
-<span class="testit"><a href="http://www.javatpoint.com/opr/test.jsp?filename=TestArrayLinked" target="_blank">Test it Now</a></span>
+LinkedList class can act as a list and queue both because it implements List and Deque interfaces.
 
-<p>Output:</p>
-<div class="codeblock3"><pre>arraylist: [Ravi,Vijay,Ravi,Ajay]
-linkedlist: [James,Serena,Swati,Junaid]
-</pre></div>
-
-
-<div class="nexttopicdiv">
-<span class="nexttopictext">Next Topic</span><span class="nexttopiclink"><a href="ListIterator-interface-in-collection-framework">ListIterator in Java Collection</a></span>
-</div>
-
-
-<br><br>
-<div id="bottomnext">
-<a style="float:left" class="next" href="LinkedList-in-collection-framework">← prev</a>
-<a style="float:right" class="next" href="ListIterator-interface-in-collection-framework">next →</a>
-</div>
-<br><br>
-</td></tr>
-</tbody></table>
+4) ArrayList is better for storing and accessing data.
+	
+   LinkedList is better for manipulating data.
