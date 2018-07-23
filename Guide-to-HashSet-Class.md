@@ -167,6 +167,12 @@ Output :
 [element1]
 ```
 ## HashSet Bulk Operations API's with Examples
+Let's write below bulk operation methods with examples
+* addAll()
+* retainAll()
+* containsAll()
+* removeAll()
+
 ```java
 // Set bulk operations
 private static void bulkOperationDemo() {
