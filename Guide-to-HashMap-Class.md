@@ -339,3 +339,32 @@ public static void forEachWithMap() {
 	});
 }
 ```
+## Synchronizing Access to Java HashMap
+
+HashMap is not synchronized, which means you cannot use it on multi-threaded Java program without external synchronization. In another word, if you share one instance of HashMap between multiple threads, each is either adding, removing or updating entries then it's possible that HashMap loss its structure and not behave as expected.
+
+* Use the _Collections.synchronizedMap()_ method to obtain a synchronized view of the HashMap.
+* Write the increment logic inside a _synchronized_ block.
+* We can use a ConcurrentHashMap for thread safety instead of the HashMap obtained via Collections.synchronizedMap() method. The ConcurrentHashMap provides thread-safe operations on the Map.
+
+```java
+Map<String, String> currencies = new HashMap<String, String>();
+currencies.put("USA", "USD");
+currencies.put("England", "GBP");
+currencies.put("Canada", "CAD");
+currencies.put("HongKong", "HKD");
+currencies.put("Australia", "AUD");
+
+// Synchronizing HashMap in Java
+currencies = Collections.synchronizedMap(currencies);
+// Make sure to synchronize Map while Iterating
+// getting key set can be outside synchronized block
+Set<String> keySet = currencies.keySet();
+
+synchronized (currencies) {
+	Iterator<String> itr = keySet.iterator();
+	while (itr.hasNext()) {
+		System.out.println(itr.next());
+	}
+}
+```
