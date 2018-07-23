@@ -1,5 +1,5 @@
 # Guide to Set Interface and it's HashSet Implementation
-In this guide, we’re going to take a look at `HashSet` class from Java Collections Framework.
+In this guide, we’re going to take a look at HashSet class from Java Collections Framework.
 
 In this guide, JDK 8 features are used to loop over the list of elements.
 
@@ -12,12 +12,12 @@ In this guide, JDK 8 features are used to loop over the list of elements.
 * Three ways to iterate the Set collection
 * How to make HashSet thread safe?
 ## Set interface Overview
-* The `Set` interface contains only methods inherited from `Collection` interface and adds the restriction that duplicate elements are prohibited.
-* A `Set` that contains no duplicate elements. More formally, sets contain no pair of elements e1 and e2 such that e1.equals(e2), and at most one null element.
+* The Set interface contains only methods inherited from Collection interface and adds the restriction that duplicate elements are prohibited.
+* A Set that contains no duplicate elements. More formally, sets contain no pair of elements e1 and e2 such that e1.equals(e2), and at most one null element.
 * As implied by its name, this interface models the mathematical set abstraction.
-* `Set` does not guarantee an insertion order.
+* Set does not guarantee an insertion order.
 ## HashSet class Overview
-Java `HashSet` class is used to create a collection that uses a hash table for storage. It inherits the `AbstractSet` class and implements `Set` interface.
+Java HashSet class is used to create a collection that uses a hash table for storage. It inherits the AbstractSet class and implements Set interface.
 
 **The important points about Java HashSet class are:**
 
@@ -27,10 +27,10 @@ Java `HashSet` class is used to create a collection that uses a hash table for s
 * List can contain duplicate elements whereas Set contains unique elements only.
 
 ### Hierarchy of HashSet class
-The `HashSet` class extends `AbstractSet` class which implements `Set` interface. **The Set interface inherits Collection and Iterable interfaces in hierarchical order.**
+The HashSet class extends AbstractSet class which implements Set interface. **The Set interface inherits Collection and Iterable interfaces in hierarchical order.**
 
 ## Demonstrate with an example how the Set contains duplicates and null values?
-```java
+java
 public class SetInterfaceHashImpl {
 
 	public static void main(String[] args) {
@@ -56,15 +56,15 @@ public class SetInterfaceHashImpl {
 		System.out.println(set.toString());
 	}
 }
-```
+
 Output :
-```
+
 [null]
 
 [element1]
-```
+
 ## How to perform bulk operations using Set?
-```java
+java
 // Set bulk operations
 private static void bulkOperationDemo() {
 	Set<String> set = new HashSet<>();
@@ -135,14 +135,13 @@ private static void iterateDemo() {
 	// Java 8
 	list.forEach(str -> System.out.println(" only forward direction ---" + str));
 }
-```
+
 ## How to make HashSet thread safe?
 This class implementation is not synchronized so it is not thread-safe. If multiple threads access a hash set concurrently, and at least one of the threads modifies the set, it must be synchronized externally.HashSet must be synchronized externally.
 Example :
-```java
+java
 // HashSet is not synchronized
 private static void synchronizedHashSetDemo() {
 	Set<String> set = new HashSet<>();
 	Set<String> synchronizedSet = Collections.synchronizedSet(set);
 }
-```
