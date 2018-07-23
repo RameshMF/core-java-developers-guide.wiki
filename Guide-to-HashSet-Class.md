@@ -8,6 +8,8 @@ In this guide, JDK 8 features are used to loop over the list of elements.
 1. Set interface Overview 
 2. HashSet class Overview
 3. Create a HashSet and Adding new Elements Example
+* add() method
+* addAll() method
 4. HashSet remove API's with Example
 * remove(Object o)
 * removeAll(Collection<?> c)
@@ -42,7 +44,7 @@ Java HashSet class is used to create a collection that uses a hash table for sto
 * List can contain duplicate elements whereas Set contains unique elements only.
 
 ## Create a HashSet and Adding new Elements Example
-
+### add()
 The example below shows how to create a HashSet using the HashSet() constructor, and add new elements to it using the add() method.
 
 ```java
@@ -63,6 +65,7 @@ daysOfWeek.add("Monday");
 
 System.out.println(daysOfWeek);
 ```
+### addAll()
 Creating HashSet from Collection Example
 ```java
 List<Integer> list = new ArrayList<>();
