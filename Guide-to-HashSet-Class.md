@@ -73,7 +73,7 @@ set.addAll(list2);
 System.out.println(set);
 ```
 ## HashSet remove API's with Example
-### remove()
+### remove(Object o)
 Remove an element from a HashSet (The remove() method returns false if the element does not exist in the HashSet)
 ```java
 Set<Integer> numbers = new HashSet<>();
@@ -93,7 +93,7 @@ boolean isRemoved = numbers.remove(10);
 System.out.println("After remove(10) => " + numbers);
 
 ```
-### removeAll()
+### removeAll(Collection<?> c)
 
 Remove all elements belonging to a given collection from a HashSet
 ```java
@@ -104,7 +104,7 @@ perfectSquares.add(9);
 numbers.removeAll(perfectSquares);
 System.out.println("After removeAll(perfectSquares) => " + numbers);
 ```
-### removeIf()
+### removeIf(Predicate<? super Integer> filter)
 Remove all elements matching a given predicate
 ```java
 numbers.removeIf(num -> num % 2 == 0);
@@ -116,7 +116,8 @@ Remove all elements from HashSet (clear it completely)
 numbers.clear();
 System.out.println("After clear() => " + numbers);
 ```
-## Demonstrate with an example how the Set contains duplicates and null values?
+
+## Demonstration how the Set contains duplicates and null values?
 java
 public class SetInterfaceHashImpl {
 
@@ -150,7 +151,7 @@ Output :
 
 [element1]
 
-## How to perform bulk operations using Set?
+## HashSet Bulk Operations API's with Examples
 java
 // Set bulk operations
 private static void bulkOperationDemo() {
@@ -198,31 +199,123 @@ private static void bulkOperationDemo() {
 private static void printMessage(Set<String> difference, String msg) {
 	difference.forEach(key -> System.out.println(msg + key));
 }
-Three ways to iterate the Set collection
-// Three ways to iterator list
-private static void iterateDemo() {
-	Set<String> list = new HashSet<>();
-	list.add("element 1");
-	list.add("element 2");
-	list.add("element 3");
-	list.add("element 4");
+```
+Iterating over a HashSet
+The following example shows different ways of iterating over a HashSet
 
-	// using Iterator
-	Iterator<String> iterator = list.iterator();
-	while (iterator.hasNext()) {
-		String str = iterator.next();
-		System.out.println(" only forward direction ---" + str);
-	}
+Iterate over a HashSet using Java 8 forEach and lambda expression.
+Iterate over a HashSet using iterator().
+Iterate over a HashSet using iterator() and Java 8 forEachRemaining() method.
+Iterate over a HashSet using simple for-each loop.
 
-	// Using advanced for loop
-	for (String str : list) {
-		System.out.println(" only forward direction ---" + str);
-	}
+### iterator()
+Set<String> list = new HashSet<>();
+list.add("element 1");
+list.add("element 2");
+list.add("element 3");
+list.add("element 4");
 
-	// Java 8
-	list.forEach(str -> System.out.println(" only forward direction ---" + str));
+// using Iterator
+Iterator<String> iterator = list.iterator();
+while (iterator.hasNext()) {
+	String str = iterator.next();
+	System.out.println(" only forward direction ---" + str);
+}
+```
+### Advance for() loop
+```java
+// Using advanced for loop
+for (String str : list) {
+	System.out.println(" only forward direction ---" + str);
+}
+```
+### forEachRemaining()
+```java
+// Java 8
+list.forEachRemaining(str -> System.out.println(" only forward direction ---" + str));
+```
+
+### forEach()
+```java
+// Java 8
+list.forEach(str -> System.out.println(" only forward direction ---" + str));
+```
+## HashSet with User defined objects
+This example shows how to create a HashSet of user defined objects.
+```java
+import java.util.HashSet;
+import java.util.Objects;
+import java.util.Set;
+
+class Customer {
+    private long id;
+    private String name;
+
+    public Customer(long id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
+    public long getId() {
+        return id;
+    }
+
+    public void setId(long id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    // Two customers are equal if their IDs are equal
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+        Customer customer = (Customer) o;
+        return id == customer.id;
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(id);
+    }
+
+    @Override
+    public String toString() {
+        return "Customer{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                '}';
+    }
 }
 
+public class HashSetUserDefinedObjectExample {
+    public static void main(String[] args) {
+        Set<Customer> customers = new HashSet<>();
+        customers.add(new Customer(101, "Rajeev"));
+        customers.add(new Customer(102, "Sachin"));
+        customers.add(new Customer(103, "Chris"));
+
+        /*
+          HashSet will use the `equals()` & `hashCode()` implementations 
+          of the Customer class to check for duplicates and ignore them
+        */
+        customers.add(new Customer(101, "Rajeev"));
+
+        System.out.println(customers);
+    }
+}
+```
+Output
+```
+[Customer{id=101, name='Rajeev'}, Customer{id=102, name='Sachin'}, Customer{id=103, name='Chris'}]
+```
 ## How to make HashSet thread safe?
 This class implementation is not synchronized so it is not thread-safe. If multiple threads access a hash set concurrently, and at least one of the threads modifies the set, it must be synchronized externally.HashSet must be synchronized externally.
 Example :
