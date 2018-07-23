@@ -5,13 +5,35 @@ In this guide, JDK 8 features are used to loop over the map.
 
 ## What will we learn?
 
-* Map interface Overview 
-* HashMap class Overview
-* HashMap demonstration for null keys and null values
-* How to perform range view operations in Map?
-* Two ways to iterate Map
-* How to store multiple values in Map?
-* Java 8 forEach() method with Map
+1. Map interface Overview 
+2. HashMap class Overview
+3. Creating a HashMap and Adding key-value pairs to it
+* put(String key, Integer value)
+* putIfAbsent(String key, Integer value)
+4. HashMap API's for accessing keys and modifying their associated value
+* isEmpty()
+* size()
+* containsKey(Object key)
+* containsValue(Object value)
+* get(Object key)
+
+5. HashMap remove API's with Examples
+* remove(Object key)
+* remove(Object key, Object value)
+
+6. HashMap demonstration for null keys and null values
+
+7. How to perform range view operations in Map?
+* keySet()
+* values()
+* entrySet()
+
+8. Different ways to iterate over Map
+
+9. How to store multiple values in Map?
+
+10. Java 8 forEach() method with Map
+
 ## Map interface Overview
 1. A Map is an object that maps keys to values. Each key and value pair is known as an entry. Map contains only unique keys.
 2. A map cannot contain duplicate keys: Each key can map to at most one value. It models the mathematical function abstraction.
@@ -47,7 +69,7 @@ numberMapping.putIfAbsent("Four", 4);
 
 System.out.println(numberMapping);
 ```
-### Integer java.util.Map.put(String key, Integer value)
+### put(String key, Integer value)
 Associates the specified value with the specified key in this map (optional operation).
 ```java
 // Creating a HashMap
@@ -59,7 +81,7 @@ numberMapping.put("Two", 2);
 numberMapping.put("Three", 3);
 ```
 
-### Integer java.util.Map.putIfAbsent(String key, Integer value)
+### putIfAbsent(String key, Integer value)
 If the specified key is not already associated with a value (or is mapped to null) associates it with the given value and returns null, else returns the current value.
 ```java
 // Creating a HashMap
@@ -75,7 +97,7 @@ numberMapping.putIfAbsent("Four", 4);
 * How to check if a given value exists in a HashMap | containsValue()
 * How to get the value associated with a given key in the HashMap | get()
 * How to modify the value associated with a given key in the HashMap | put()
-### boolean java.util.Map.isEmpty()
+### isEmpty()
 Returns true if this map contains no key-value mappings.
 ```java
 Map<String, String> userCityMapping = new HashMap<>();
@@ -83,7 +105,7 @@ Map<String, String> userCityMapping = new HashMap<>();
 // Check if a HashMap is empty
 System.out.println("is userCityMapping empty? : " + userCityMapping.isEmpty());
 ```
-### int java.util.Map.size()
+### size()
 Returns the number of key-value mappings in this map. If the map contains more than Integer.MAX_VALUE elements, returns Integer.MAX_VALUE.
 ```java
 Map<String, String> userCityMapping = new HashMap<>();
@@ -93,7 +115,7 @@ userCityMapping.put("Steve", "London");
 // Find the size of a HashMap
 System.out.println("We have the city information of " + userCityMapping.size() + " users");
 ```
-### boolean java.util.Map.containsKey(Object key)
+### containsKey(Object key)
 Returns true if this map contains a mapping for the specified key. More formally, returns true if and only if this map contains a mapping for a key k such that (key==null ? k==null : key.equals(k)). (There can be at most one such mapping.)
 ```java
 Map<String, String> userCityMapping = new HashMap<>();
@@ -111,7 +133,7 @@ if(userCityMapping.containsKey(userName)) {
 	System.out.println("City details not found for user " + userName);
 }
 ```
-### boolean java.util.Map.containsValue(Object value)
+### containsValue(Object value)
 Returns true if this map maps one or more keys to the specified value. More formally, returns true if and only if this map contains at least one mapping to a value v such that (value==null ? v==null : value.equals(v)). This operation will probably require time linear in the map size for most implementations of the Map interface.
 ```java
 Map<String, String> userCityMapping = new HashMap<>();
@@ -126,7 +148,7 @@ if(userCityMapping.containsValue("New York")) {
 	System.out.println("There is not user in the userCityMapping who lives in New York");
 }
 ```
-### String java.util.Map.get(Object key)
+### get(Object key)
 Returns the value to which the specified key is mapped, or null if this map contains no mapping for the key.
 ```java
 Map<String, String> userCityMapping = new HashMap<>();
@@ -139,7 +161,7 @@ System.out.println("Lisa's city : " + userCityMapping.get("Steve"));
 ## HashMap remove API's with Examples
 * Remove a key from a HashMap | remove(Object key)
 * Remove a key from a HashMap only if it is associated with a given value | remove(Object key, Object value)
-### String java.util.Map.remove(Object key)
+### remove(Object key)
 Removes the mapping for a key from this map if it is present (optional operation). More formally, if this map contains a mapping from key k to value v such that (key==null ? k==null : key.equals(k)), that mapping is removed. (The map can contain at most one such mapping.) 
 ```java
 Map<String, String> husbandWifeMapping = new HashMap<>();
@@ -150,8 +172,9 @@ husbandWifeMapping.put("Steve", "Jennifer");
 String husband = "Chris";
 String wife = husbandWifeMapping.remove(husband);
 ```
-### boolean java.util.Map.remove(Object key, Object value)
+### remove(Object key, Object value)
 Removes the entry for the specified key only if it is currently mapped to the specified value.
+```java
 Map<String, String> husbandWifeMapping = new HashMap<>();
 husbandWifeMapping.put("Jack", "Marie");
 husbandWifeMapping.put("Chris", "Lisa");
@@ -237,7 +260,7 @@ private static void collectionViewsDemo() {
 	}
 }
 ```
-## Two ways to iterate Map
+## Different ways to iterate over Map
 ```java
 private static void iterateMap() {
 
