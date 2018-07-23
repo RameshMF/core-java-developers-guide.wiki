@@ -28,13 +28,7 @@ The important points about Java ArrayList class are:
 * Java ArrayList allows random access because array works at the index basis.
 * In Java ArrayList class, manipulation is slow because a lot of shifting needs to be occurred if any element is removed from the array list.
 
-### Hierarchy of ArrayList class
-
-As shown in above diagram, Java ArrayList class extends AbstractList class which implements List interface. The List interface extends Collection and Iterable interfaces in hierarchical order.
-
-diagram here
-
-## Demonstrate with an example how the List contains duplicates and null values?
+## Demonstration of how the List contains duplicates and null values?
 This example demonstrates how the ArrayList contains duplicate and null values.
 
 In this example, we have passed 2 null values and output should be null values. Note that the output of this example print duplicate elements.
@@ -77,7 +71,7 @@ Output :
 
 [duplicate, duplicate]
 ```
-## Demonstrate with an example how elements in list positional access and search operations?
+## Demonstration of how elements in list positional access and search operations?
 Manipulates elements based on their numerical position in the list. This includes methods such as get, set, add, addAll, and remove.
 
 The basic positional access methods are **get, set, add and remove**. (The set and remove operations return the old value that is being overwritten or removed.) Other operations (indexOf and lastIndexOf) return the first or last index of the specified element in the list.
@@ -117,7 +111,7 @@ private static void positionalAccess() {
 }
 ```
 ## How to search elements in List?
-```java
+
 `indexOf()` and `lastIndexOf()` methods can use to search an element in the list with specific index.
 
 Please refer comments in source code are self descriptive.
