@@ -1,4 +1,3 @@
-# Guide to Set Interface and it's LinkedHashSet Implementation
 In this guide, we see the Implementation of LinkedHashSet class using examples.
 
 ## What will we learn?
