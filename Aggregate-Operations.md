@@ -244,5 +244,12 @@ From above explained as below important points
 
 * The average operation calculates the average value of the elements contained in a stream of type IntStream. It returns an object of type OptionalDouble. If the stream contains no elements, then the average operation returns an empty instance of OptionalDouble, and invoking the method getAsDouble throws a NoSuchElementException.
 
+## Differences Between Aggregate Operations and Iterators
+Aggregate operations, like forEach, appear to be like iterators. However, they have several fundamental differences:
 
+**They use internal iteration:** Aggregate operations do not contain a method like next to instruct them to process the next element of the collection. With internal delegation, your application determines what collection it iterates, but the JDK determines how to iterate the collection. 
+
+_They process elements from a stream:_ Aggregate operations process elements from a stream, not directly from a collection. Consequently, they are also called stream operations.
+
+_They support behavior as parameters:_ You can specify lambda expressions as parameters for most aggregate operations. This enables you to customize the behavior of a particular aggregate operation.
 
