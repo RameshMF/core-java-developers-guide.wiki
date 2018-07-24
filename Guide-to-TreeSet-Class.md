@@ -9,8 +9,6 @@ Following are few key points to note about TreeSet in Java -
 
 * TreeSet internally uses a TreeMap to store elements.
 
-* TreeSet class is not thread-safe. You must explicitly synchronize concurrent access to a TreeSet in a multi-threaded environment.
-
 * The TreeSet class internally uses a TreeMap to store elements. 
 
 * This implementation provides guaranteed log(n) time cost for the basic operations (add, remove and contains). 
@@ -22,7 +20,7 @@ Following are few key points to note about TreeSet in Java -
 
 * The iterators returned by this class's iterator method are fail-fast: if the set is modified at any time after the iterator is created, in any way except through the iterator's own remove method, the iterator will throw a ConcurrentModificationException.
 
-Create TreeSet Example
+## Create TreeSet Example
 ```java
 // Creating a TreeSet
 TreeSet<String> fruits = new TreeSet<>();
@@ -92,6 +90,10 @@ weekDays.add("Sunday");
 
 System.out.println("weekDays Set : " + weekDays);
 ```
+Output:
+```
+weekDays Set : [Wednesday, Tuesday, Thursday , Sunday, Saturday  , Monday, Friday ]
+```
 ## Accessing the elements of a TreeSet
 
 Find the size of a TreeSet.
@@ -159,4 +161,53 @@ students.add("Prakash");
 students.add("Amir");
 String name = "amir";
 System.out.println("Element just lower than "  + name + " : " + students.lower(name));
+```
+## Removing elements from a TreeSet
+
+Remove an element from a TreeSet.
+```java
+TreeSet<Integer> numbers = new TreeSet<>();
+
+numbers.add(10);
+numbers.add(15);
+numbers.add(20);
+numbers.add(25);
+
+// Remove an element from the TreeSet
+boolean isRemoved = numbers.remove(49);
+```
+Remove all elements that satisfy a given predicate.
+```java
+TreeSet<Integer> numbers = new TreeSet<>();
+
+numbers.add(10);
+numbers.add(15);
+numbers.add(20);
+numbers.add(25);
+// Remove all elements divisible by 3
+numbers.removeIf(number -> number % 3 == 0);
+```
+Remove the first element of the TreeSet.
+```java
+TreeSet<Integer> numbers = new TreeSet<>();
+
+numbers.add(10);
+numbers.add(15);
+numbers.add(20);
+numbers.add(25);
+// Retrieve and remove the first element from the TreeSet
+Integer num = numbers.pollFirst();
+System.out.println("Removed first element " + num + " from the TreeSet : " + numbers);
+```
+Remove the last element of the TreeSet.
+```java
+TreeSet<Integer> numbers = new TreeSet<>();
+
+numbers.add(10);
+numbers.add(15);
+numbers.add(20);
+numbers.add(25);
+// Retrieve and remove the last element from the TreeSet
+num = numbers.pollLast();
+System.out.println("Removed last element " + num + " from the TreeSet : " + numbers);
 ```
