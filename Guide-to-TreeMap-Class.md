@@ -7,13 +7,13 @@ The entries in a TreeMap are always sorted based on the natural ordering of the 
 
 ## What will we learn?
 
-* Overview of TreeMap class
+1. Overview of TreeMap class
+1. Create TreeMap Example
+1. TreeMap Sorting Order Example(Ascending Order)
+1. TreeMap with a custom Comparator (Descending Order)
+1. Accessing the entries of a TreeMap
 
-* Hierarchy of TreeMap class
-
-* Demonstrate TreeMap Implementation with examples
-
-## Overview of TreeMap class
+## 1. Overview of TreeMap class
 Java TreeMap class implements the Map interface by using a tree. It provides an efficient means of storing key/value pairs in sorted order.
 
 **The important points about Java TreeMap class are:**
@@ -22,7 +22,7 @@ Java TreeMap class implements the Map interface by using a tree. It provides an 
 * It contains only unique elements.
 * It cannot have null key but can have multiple null values.
 * It is same as HashMap instead maintains ascending order.
-## Create TreeMap Example
+## 2. Create TreeMap Example
 ```java
 // Creating a TreeMap
 TreeMap<String, String> fileExtensions  = new TreeMap<>();
@@ -41,7 +41,7 @@ Output:
 ```
 {c++=.cpp, golang=.go, java=.java, kotlin=.kt, python=.py}
 ```
-## TreeMap Sorting Order Example(Ascending Order)
+## 3. TreeMap Sorting Order Example(Ascending Order)
 In this example, the elements are sorted in natural ordering.
 ```java
 public class MapInterfaceTreeSetImpl {
@@ -85,7 +85,7 @@ value2
 key3
 value3
 ```
-## TreeMap with a custom Comparator (Descending Order)
+## 4. TreeMap with a custom Comparator (Descending Order)
 This example demonstrates how to create a TreeMap with a custom comparator that orders the TreeMap entries in the descending order of keys -
 ```java
 // Creating a TreeMap with a Custom comparator (Descending order)
@@ -106,7 +106,7 @@ Output:
 {two=2, three=3, one=1, four=4, five=5}
 ```
 Note that the keys are sorted in descending order.
-## Accessing the entries of a TreeMap
+## 5. Accessing the entries of a TreeMap
 Find the size of a TreeMap.
 ```java
 TreeMap<Integer, String> users = new TreeMap<>();
