@@ -114,6 +114,16 @@ System.out.println("After remove(10) => " + numbers);
 
 Remove all elements belonging to a given collection from a HashSet
 ```java
+Set<Integer> numbers = new LinkedHashSet<>();
+numbers.add(2);
+numbers.add(3);
+numbers.add(4);
+numbers.add(5);
+numbers.add(6);
+numbers.add(7);
+numbers.add(8);
+numbers.add(9);
+numbers.add(10);
 List<Integer> perfectSquares = new ArrayList<>();
 perfectSquares.add(4);
 perfectSquares.add(9);
