@@ -41,7 +41,7 @@ Output:
 ```
 {c++=.cpp, golang=.go, java=.java, kotlin=.kt, python=.py}
 ```
-## TreeMap Sorting Order Example
+## TreeMap Sorting Order Example(Ascending Order)
 In this example, the elements are sorted in natural ordering.
 ```java
 public class MapInterfaceTreeSetImpl {
