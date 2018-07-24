@@ -1,12 +1,35 @@
 In this guide, we see the Implementation of LinkedHashMap class using examples.
 
+The HashMap class doesn’t guarantee any specific iteration order of the elements. It doesn’t keep track of the order in which the elements are inserted, and produces the elements in a random order every time you iterate over it.
+
+If you want a predictable iteration order of the elements in a Map, then you can use a LinkedHashMap.
+
 ## What will we learn?
 
-* Overview of LinkedHashMap  class
+1. Overview of LinkedHashMap  class
+2. Creating and Initializing a LinkedHashMap
+* put(String key, Integer value)
+* putIfAbsent(String key, Integer value)
 
-* Hierarchy of LinkedHashMap class
+3. LinkedHashMap API's for accessing keys and modifying their associated value
+* isEmpty()
+* size()
+* containsKey(Object key)
+* containsValue(Object value)
+* get(Object key)
 
-* Demonstrate LinkedHashMap Implementation with examples
+4. HashMap remove API's with Examples
+* remove(Object key)
+* remove(Object key, Object value)
+
+5. Iterating over a LinkedHashMap
+* Iterate over a LinkedHashMap using Java 8 forEach and lambda expression.
+* Iterate over a LinkedHashMap’s entrySet using Java 8 forEach and lambda expression.
+* Iterate over a LinkedHashMap’s entrySet using iterator().
+* Iterate over a LinkedHashMap’s entrySet using iterator() and Java 8 forEachRemaining() method.
+
+6. LinkedHashMap Maintain Insertion Order Example
+
 
 ## Overview of LinkedHashMap  class
 Java LinkedHashMap class is Hash table and Linked list implementation of the Map interface, with predictable iteration order. It inherits HashMap class and implements the Map interface.
