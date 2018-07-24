@@ -96,7 +96,7 @@ weekDays Set : [Wednesday, Tuesday, Thursday , Sunday, Saturday  , Monday, Frida
 ```
 ## Accessing the elements of a TreeSet
 
-Find the size of a TreeSet.
+Example 1: Find the size of a TreeSet.
 ```java
 TreeSet<String> students = new TreeSet<>(String.CASE_INSENSITIVE_ORDER);
 
@@ -106,7 +106,7 @@ students.add("Amir");
 // Finding the size of a TreeSet
 System.out.println("Number of elements in the TreeSet : " + students.size());
 ```
-Check if an element exists in a TreeSet.
+Example 2: Check if an element exists in a TreeSet.
 ```java
 TreeSet<String> students = new TreeSet<>(String.CASE_INSENSITIVE_ORDER);
 
@@ -122,7 +122,7 @@ if(students.contains(name)) {
 	System.out.println("TreeSet does not contain the element : " + name);
 }
 ```
-Find the first element in the TreeSet.
+Example 3: Find the first element in the TreeSet.
 ```java
 TreeSet<String> students = new TreeSet<>(String.CASE_INSENSITIVE_ORDER);
 
@@ -133,7 +133,7 @@ students.add("Amir");
 // Navigating through the TreeSet
 System.out.println("First element : " + students.first());
 ```
-Find the last element in the TreeSet.
+Example 4: Find the last element in the TreeSet.
 ```java
 TreeSet<String> students = new TreeSet<>(String.CASE_INSENSITIVE_ORDER);
 
@@ -142,7 +142,7 @@ students.add("Prakash");
 students.add("Amir");
 System.out.println("Last element : " + students.last());
 ```
-Find the element just higher than the given element in the TreeSet.
+Example 5: Find the element just higher than the given element in the TreeSet.
 ```java
 TreeSet<String> students = new TreeSet<>(String.CASE_INSENSITIVE_ORDER);
 
@@ -152,7 +152,7 @@ students.add("Amir");
 String name = "amir";
 System.out.println("Element just greater than "  + name + " : " + students.higher(name));
 ```
-Find the element just lower than the given element in the TreeSet.
+Example 6: Find the element just lower than the given element in the TreeSet.
 ```java
 TreeSet<String> students = new TreeSet<>(String.CASE_INSENSITIVE_ORDER);
 
@@ -164,7 +164,7 @@ System.out.println("Element just lower than "  + name + " : " + students.lower(n
 ```
 ## Removing elements from a TreeSet
 
-Remove an element from a TreeSet.
+Example 1: Remove an element from a TreeSet.
 ```java
 TreeSet<Integer> numbers = new TreeSet<>();
 
@@ -176,7 +176,7 @@ numbers.add(25);
 // Remove an element from the TreeSet
 boolean isRemoved = numbers.remove(49);
 ```
-Remove all elements that satisfy a given predicate.
+Example 2: Remove all elements that satisfy a given predicate.
 ```java
 TreeSet<Integer> numbers = new TreeSet<>();
 
@@ -187,7 +187,7 @@ numbers.add(25);
 // Remove all elements divisible by 3
 numbers.removeIf(number -> number % 3 == 0);
 ```
-Remove the first element of the TreeSet.
+Example 3: Remove the first element of the TreeSet.
 ```java
 TreeSet<Integer> numbers = new TreeSet<>();
 
@@ -199,7 +199,7 @@ numbers.add(25);
 Integer num = numbers.pollFirst();
 System.out.println("Removed first element " + num + " from the TreeSet : " + numbers);
 ```
-Remove the last element of the TreeSet.
+Example 4: Remove the last element of the TreeSet.
 ```java
 TreeSet<Integer> numbers = new TreeSet<>();
 
