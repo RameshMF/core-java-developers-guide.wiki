@@ -4,7 +4,12 @@ In this guide, we see the Implementation of LinkedHashSet class using examples.
 ## What will we learn?
 
 * Overview of LinkedHashSet class
-
+Create LinkedHashSet Example
+LinkedHashSet Insertion Order Example
+LinkedHashSet remove API's with Example
+Iterating over a LinkedHashSet
+LinkedHashSet with User defined objects
+How to make LinkedHashSet thread safe?
 * Hierarchy of LinkedHashSet class
 
 * Demonstrate LinkedHashSet Implementation with examples
@@ -183,8 +188,8 @@ list.forEachRemaining(str -> System.out.println(" only forward direction ---" + 
 // Java 8
 list.forEach(str -> System.out.println(" only forward direction ---" + str));
 ```
-## HashSet with User defined objects
-This example shows how to create a HashSet of user defined objects.
+## LinkedHashSet with User defined objects
+This example shows how to create a LinkedHashSet of user defined objects and it maintains insertion order.
 ```java
 import java.util.HashSet;
 import java.util.Objects;
