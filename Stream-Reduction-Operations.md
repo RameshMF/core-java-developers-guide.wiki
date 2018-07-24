@@ -81,6 +81,7 @@ class Averager implements IntConsumer
     }
 }
 ```
+
 The following pipeline uses the Averager class and the collect method to calculate the average age of all male members:
 ```java
 Averager averageCollect = roster.stream()
@@ -114,7 +115,7 @@ The Collectors class contains many useful reduction operations, such as accumula
 
 This example uses the _Collectors.toList_ operation, which accumulates the stream elements into a new instance of List. As with most operations in the Collectors class, the toList operator returns an instance of Collector, not a collection.
 
-### GroupingBy Method Examples
+### Example: Group members by gender
 The following example groups members of the collection roster by gender:
 ```java
 Map<Person.Sex, List<Person>> byGender =
@@ -125,6 +126,7 @@ Map<Person.Sex, List<Person>> byGender =
 ````
 The _groupingBy_ operation returns a map whose keys are the values that result from applying the lambda expression specified as its parameter (which is called a classification function).
 
+### Example: Group names by gender
 The following example retrieves the names of each member in the collection roster and groups them by gender:
 ```java
 Map<Person.Sex, List<String>> namesByGender =
@@ -138,7 +140,7 @@ Map<Person.Sex, List<String>> namesByGender =
                     Collectors.toList())));
 ```
 The _groupingBy_ operation in this example takes two parameters, a classification function and an instance of Collector. The Collector parameter is called a downstream collector.
-
+### Example: Total age by gender
 The following example retrieves the total age of members of each gender:
 ```java
 Map<Person.Sex, Integer> totalAgeByGender =
@@ -159,7 +161,7 @@ The reducing operation takes three parameters:
 **mapper:** The reducing operation applies this mapper function to all stream elements. In this example, the mapper retrieves the age of each member.
 
 **operation:** The operation function is used to reduce the mapped values. In this example, the operation function adds Integer values.
-
+### Example: Average age by gender
 The following example retrieves the average age of members of each gender:
 ```java
 Map<Person.Sex, Double> averageAgeByGender = roster
@@ -168,6 +170,9 @@ Map<Person.Sex, Double> averageAgeByGender = roster
         Collectors.groupingBy(
             Person::getGender,                      
             Collectors.averagingInt(Person::getAge)));
+for (Map.Entry<Person.Sex, Double> e : averageAgeByGender.entrySet()) {
+            System.out.println(e.getKey() + ": " + e.getValue());
+}
 ```
 ## Complete Code for Reference
 ```java
