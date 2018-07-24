@@ -23,7 +23,7 @@ However, the JDK provides you with the general-purpose reduction operations redu
 ## The Stream.reduce Method
 The _Stream.reduce_ method is a general-purpose reduction operation. 
 
-### Example: sum of the male members' ages
+### Example: Sum of ages with sum operation
 Consider the following pipeline, which calculates the sum of the male members' ages in the collection roster. It uses the Stream.sum reduction operation:
 ```java
 Integer totalAge = roster
@@ -31,7 +31,8 @@ Integer totalAge = roster
     .mapToInt(Person::getAge)
     .sum();
 ```
-Compare this with the following pipeline, which uses the _Stream.reduce_ operation to calculate the same value:
+### Example: Sum of ages with reduce(identity, accumulator)
+Compare above example with following pipeline, which uses the _Stream.reduce_ operation to calculate the same value:
 ```java
 Integer totalAgeReduce = roster
    .stream()
@@ -61,7 +62,7 @@ The identity value must be an identity for the accumulator function. This means 
 ## The Stream.collect Method
 Unlike the _reduce_ method, which always creates a new value when it processes an element, the _collect_ method modifies, or mutates, an existing value.
 
-### Example:find the average of values in a stream
+### Example: Average of male members with collect operation
 Consider how to find the average of values in a stream. You require two pieces of data: the total number of values and the sum of those values. However, like the reduce method and all other reduction methods, the collect method returns only one value. You can create a new data type that contains member variables that keep track of the total number of values and the sum of those values, such as the following class, Averager:
 ### Averager.java
 ```java
@@ -100,7 +101,7 @@ The collect operation in this example takes three arguments:
 
 **combiner:** The combiner function takes two result containers and merges their contents. In this example, it modifies an Averager result container by incrementing the count variable by the count member variable of the other Averager instance and adding to the total member variable the value of the other Averager instance's total member variable.
 
-### Example: Keep the names of the male members in a collection with the collect operation
+### Example: Names of male members with collect operation
 The collect operation is best suited for collections. The following example puts the names of the male members in a collection with the collect operation:
 ```java
 List<String> namesOfMaleMembersCollect = roster
