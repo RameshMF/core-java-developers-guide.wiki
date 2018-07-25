@@ -9,12 +9,12 @@ All of them come from the **Arrays** and **Collections** class, and all take the
 The great majority of the algorithms provided by the Java platform operate on List instances, but a few of them operate on arbitrary Collection instances.
 
 I would like to describe the following algorithms:
-* Sorting
-* Shuffling
-* Routine Data Manipulation
-* Searching
-* Composition
-* Finding Extreme Values
+* _Sorting_
+* _Shuffling_
+* _Routine Data Manipulation_
+* _Searching_
+* _Composition_
+* _Finding Extreme Values_
 
 In this guide, we will learn sorting the elements in either in ascending order or descending order.
 
