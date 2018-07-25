@@ -4,17 +4,18 @@ In this guide, JDK 8 features are used to loop over the list of elements.
 
 ## What will we learn?
 
-* List interface Overview 
-* ArrayList class Overview
-* Demonstrate with an example how the List contains duplicates and null values?
-* List positional access and search operations
-* How to search elements in List?
-* How to perform range view operations in List?
-* How to perform bulk operations using List?
-* Iterating over an ArrayList
-* Traverse the list in either direction using ListIterator interface
-* Creating an ArrayList from another collection
-* Removing elements from an ArrayList
+* _List interface Overview_
+* _ArrayList class Overview_
+* _Demonstrate with an example how the List contains duplicates and null values?_
+* _List positional access and search operations_
+* _How to search elements in List?_
+* _How to perform range view operations in List?_
+* _How to perform bulk operations using List?_
+* _Iterating over an ArrayList_
+* _Traverse the list in either direction using ListIterator interface_
+* _Creating an ArrayList from another collection_
+* _Removing elements from an ArrayList_
+
 ## List interface Overview 
 * An ordered collection (also known as a sequence). It guarantees insertion order.
 * The user of this interface has precise control over where in the list each element is inserted.
