@@ -1,17 +1,17 @@
-We often need to compare two values in our Java programs. Comparing primitive values like int, char, float is very easy and can be done with comparison operators like <, >, == etc.
+As we know that comparing primitive values like _int, char, float_ is very easy and can be done with comparison operators like <, >, == etc.
 
 But comparing objects is a little different. For example, how would you compare two Employees? how would you compare two Students?
 
-You need to explicitly define how the objects of user defined classes should be compared. For this purpose, Java provides two interfaces called Comparable and Comparator.
+You need to explicitly define how the objects of user defined classes should be compared. For this purpose, Java provides two interfaces called _Comparable_ and _Comparator_.
 
 In this guide, we will the Comparable Interface in detail with examples.
 
 ## What will we learn?
 
 * Overview of Comparable Interface
-* Sort user-defined objects in ascending order.
-* Sort user-defined objects in descending order
-* Sort String and Wrapper classes because these classes internally implement the Comparable interface
+* Sort User-Defined Objects in Ascending Order.
+* Sort User-Defined Objects in Descending Order
+* Sort String and Wrapper Classes
 * More Examples
 ## Overview of Comparable Interface
 
