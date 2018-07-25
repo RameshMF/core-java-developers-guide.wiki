@@ -6,13 +6,15 @@ In this guide, JDK 8 features are used to loop over the list of elements.
 
 * List interface Overview 
 * ArrayList class Overview
-* Demonstrate with an example how the List contains duplicates and null values.?
-* Demonstrate with an example how elements in list positional access and search operations.?
+* Demonstrate with an example how the List contains duplicates and null values?
+* Demonstrate with an example how elements in list positional access and search operations?
 * How to search elements in List?
 * How to perform range view operations in List?
 * How to perform bulk operations using List?
-* Three ways to iterate List collection
+* Iterating over an ArrayList
 * Traverse the list in either direction using ListIterator interface
+* Creating an ArrayList from another collection
+* Removing elements from an ArrayList
 ## List interface Overview 
 * An ordered collection (also known as a sequence). It guarantees insertion order.
 * The user of this interface has precise control over where in the list each element is inserted.
@@ -222,7 +224,7 @@ removeAll operation example ---> true
 
 containsAll operation example ---- > true
 ```
-## Three ways to iterate List collection
+## Iterating over an ArrayList
 ```java
 // Three ways to iterator list
 private static void iterateDemo() {
@@ -278,3 +280,120 @@ private static void listIterateDemo() {
 	}
 }
 ```
+## Creating an ArrayList from another collection
+This example shows:
+
+How to create an ArrayList from another collection using the _ArrayList(Collection c)_ constructor.
+
+How to add all the elements from an existing collection to the new _ArrayList_ using the _addAll()_ method.
+```java
+import java.util.ArrayList;
+import java.util.List;
+
+public class CreateArrayListFromCollectionExample {
+
+    public static void main(String[] args) {
+        List<Integer> firstFivePrimeNumbers = new ArrayList<>();
+        firstFivePrimeNumbers.add(2);
+        firstFivePrimeNumbers.add(3);
+        firstFivePrimeNumbers.add(5);
+        firstFivePrimeNumbers.add(7);
+        firstFivePrimeNumbers.add(11);
+
+        // Creating an ArrayList from another collection
+        List<Integer> firstTenPrimeNumbers = new ArrayList<>(firstFivePrimeNumbers);
+
+
+        List<Integer> nextFivePrimeNumbers = new ArrayList<>();
+        nextFivePrimeNumbers.add(13);
+        nextFivePrimeNumbers.add(17);
+        nextFivePrimeNumbers.add(19);
+        nextFivePrimeNumbers.add(23);
+        nextFivePrimeNumbers.add(29);
+
+        // Adding an entire collection to an ArrayList
+        firstTenPrimeNumbers.addAll(nextFivePrimeNumbers);
+
+        System.out.println(firstTenPrimeNumbers);
+    }
+}
+```
+Output
+```
+[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
+```
+
+Removing elements from an ArrayList
+ArrayList class provides many methods to remove elements from List based on requirement.
+Let's discuss all the remove methods that ArrayList offers.
+
+### remove(int index)
+Removes the element at the specified position in this list (optional operation). 
+
+```java
+List<String> programmingLanguages = new ArrayList<>();
+programmingLanguages.add("C");
+programmingLanguages.add("C++");
+programmingLanguages.add("Java");
+programmingLanguages.add("Kotlin");
+// Remove the element at index `5`
+programmingLanguages.remove(5);
+System.out.println("After remove(5): " + programmingLanguages);
+```
+### remove(Object o)
+Use this method to removes the first occurrence of the specified element from this list, if it is present (optional operation).
+```java
+List<String> programmingLanguages = new ArrayList<>();
+programmingLanguages.add("C");
+programmingLanguages.add("C++");
+programmingLanguages.add("Java");
+programmingLanguages.add("Kotlin");
+boolean isRemoved = programmingLanguages.remove("Kotlin");
+```
+### removeAll()
+Removes from this list all of its elements that are contained in the specified collection (optional operation).
+```java
+List<String> programmingLanguages = new ArrayList<>();
+programmingLanguages.add("C");
+programmingLanguages.add("C++");
+programmingLanguages.add("Java");
+programmingLanguages.add("Kotlin");
+
+// Remove all the elements that exist in a given collection
+List<String> scriptingLanguages = new ArrayList<>();
+scriptingLanguages.add("Java");
+scriptingLanguages.add("Kotlin");
+
+programmingLanguages.removeAll(scriptingLanguages);
+```
+### removeIf()
+Removes all of the elements of this collection that satisfy the given predicate. Errors or runtime exceptions thrown during iteration or by the predicate are relayed to the caller.
+```java
+List<String> programmingLanguages = new ArrayList<>();
+programmingLanguages.add("C");
+programmingLanguages.add("C++");
+programmingLanguages.add("Java");
+programmingLanguages.add("Kotlin");
+
+// Remove all the elements that satisfy the given predicate
+programmingLanguages.removeIf(new Predicate<String>() {
+	@Override
+	public boolean test(String s) {
+		return s.startsWith("C");
+	}
+});
+```
+### clear()
+Removes all of the elements from this list (optional operation). The list will be empty after this call returns.
+```java
+List<String> programmingLanguages = new ArrayList<>();
+programmingLanguages.add("C");
+programmingLanguages.add("C++");
+programmingLanguages.add("Java");
+programmingLanguages.add("Kotlin");
+
+// Remove all elements from the ArrayList
+programmingLanguages.clear();
+System.out.println("After clear(): " + programmingLanguages);
+```
+
