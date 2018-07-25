@@ -8,11 +8,11 @@ In this guide, we will the Comparable Interface in detail with examples.
 
 ## What will we learn?
 
-* Overview of Comparable Interface
-* Sort User-Defined Objects in Ascending Order.
-* Sort User-Defined Objects in Descending Order
-* Sort String and Wrapper Classes
-* More Examples
+* _Overview of Comparable Interface_
+* _Sort User-Defined Objects in Ascending Order._
+* _Sort User-Defined Objects in Descending Order_
+* _Sort String and Wrapper Classes_
+* _More Examples_
 ## Overview of Comparable Interface
 
 By default, a user defined class is not comparable. That is, its objects can’t be compared. To make an object comparable, the class must implement the _Comparable_ interface.
