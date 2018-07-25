@@ -7,7 +7,7 @@ In this guide, JDK 8 features are used to loop over the list of elements.
 * List interface Overview 
 * ArrayList class Overview
 * Demonstrate with an example how the List contains duplicates and null values?
-* Demonstrate with an example how elements in list positional access and search operations?
+* List positional access and search operations
 * How to search elements in List?
 * How to perform range view operations in List?
 * How to perform bulk operations using List?
@@ -73,8 +73,8 @@ Output :
 
 [duplicate, duplicate]
 ```
-## Demonstration of how elements in list positional access and search operations?
-Manipulates elements based on their numerical position in the list. This includes methods such as get, set, add, addAll, and remove.
+## List positional access and search operations
+Manipulates elements based on their numerical position in the list. This includes methods such as _get, set, add, addAll, and remove_.
 
 The basic positional access methods are **get, set, add and remove**. (The set and remove operations return the old value that is being overwritten or removed.) Other operations (indexOf and lastIndexOf) return the first or last index of the specified element in the list.
 
