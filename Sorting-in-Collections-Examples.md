@@ -1,3 +1,10 @@
+## Overview
+In this post, we will learn Collections sorting examples such sorting Strings, Wrapper Classes and User-Defined objects in ascending and descending order.
+
+String class and Wrapper classes implements the Comparable interface.So if you store the objects of string or wrapper classes, it will be Comparable.
+
+_Collections_ Utility class provides static methods for sorting the elements of collection.If collection elements are of Set type, we can use _TreeSet_. But We cannot sort the elements of _List.Collections_ class provides methods for sorting the elements of _List_ type elements.
+## Sorting in Collections Examples
 * Sort Strings in Ascending Order
 * Sort Strings in Descending Order
 * Wrapper Classes in Ascending Order
