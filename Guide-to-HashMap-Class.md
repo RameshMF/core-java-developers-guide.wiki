@@ -4,7 +4,7 @@ In this guide, JDK 8 features are used to loop over the map.
 
 ## What will we learn?
 
-1. _Map interface Overview _
+1. _Map interface Overview_
 2. _HashMap class Overview_
 3. _Creating a HashMap and Adding key-value pairs to it_
 * _put(String key, Integer value)_
