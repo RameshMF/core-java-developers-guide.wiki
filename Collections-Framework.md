@@ -1,5 +1,7 @@
 Collections Framework Overview
 
+Guide to ArrayList Class
+
 Guide to Properties Class : https://www.javatpoint.com/properties-class-in-java
 
 Sorting Collections Examples
