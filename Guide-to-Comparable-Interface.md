@@ -1,51 +1,42 @@
-In this guide, we will see how to sort user-defined objects in ascending and descending order using `Comparable` Interface.
+We often need to compare two values in our Java programs. Comparing primitive values like int, char, float is very easy and can be done with comparison operators like <, >, == etc.
+
+But comparing objects is a little different. For example, how would you compare two Employees? how would you compare two Students?
+
+You need to explicitly define how the objects of user defined classes should be compared. For this purpose, Java provides two interfaces called Comparable and Comparator.
+
+In this guide, we will the Comparable Interface in detail with examples.
 
 ## What will we learn?
 
-* Overview of `Comparable` Interface
+* Overview of Comparable Interface
 * Sort user-defined objects in ascending order.
 * Sort user-defined objects in descending order
-* Sort String and Wrapper classes because these classes internally implement the `Comparable` interface
+* Sort String and Wrapper classes because these classes internally implement the Comparable interface
 * More Examples
 ## Overview of Comparable Interface
-Java `Comparable` interface is used to order the objects of user-defined class.
 
-If the List consists of String elements, it will be sorted into alphabetical order. If it consists of Date elements, it will be sorted into chronological order. How does this happen? String and Date both implement the `Comparable` interface. `Comparable` implementations provide a natural ordering for a class, which allows objects of that class to be sorted automatically. 
+By default, a user defined class is not comparable. That is, its objects can’t be compared. To make an object comparable, the class must implement the _Comparable_ interface.
 
-The following table summarizes some of the more important Java platform classes that implement `Comparable`.
-```java
-Classes Implementing Comparable
-Class	Natural Ordering
-Byte	Signed numerical
-Character	Unsigned numerical
-Long	Signed numerical
-Integer	Signed numerical
-Short	Signed numerical
-Double	Signed numerical
-Float	Signed numerical
-BigInteger	Signed numerical
-BigDecimal	Signed numerical
-Boolean	Boolean.FALSE < Boolean.TRUE
-File	System-dependent lexicographic on path name
-String	Lexicographic
-Date	Chronological
-CollationKey	Locale-specific lexicographic 
-``` 
-
-If you try to sort a list, the elements of which do not implement `Comparable`, `Collections.sort(list)` will throw a `ClassCastException`. Similarly, `Collections.sort(list, comparator)` will throw a `ClassCastException` if you try to sort a list whose elements cannot be compared to one another using the comparator. Elements that can be compared to one another are called mutually comparable. Although elements of different types may be mutually comparable, none of the classes listed here permit interclass comparison.
-
-This is all you really need to know about the `Comparable` interface if you just want to sort lists of comparable elements or to create sorted collections of them. The next section will be of interest to you if you want to implement your own `Comparable` type.
-
-### Writing Your Own Comparable Types
-The `Comparable` interface consists of the following method.
+The Comparable interface has a single method called _compareTo()_ that you need to implement in order to define how an object compares with the supplied object -
 ```java
 public interface Comparable<T> {
-    public int compareTo(T o);
+     public int compareTo(T o);
 }
 ```
-The `compareTo` method compares the receiving object with the specified object and returns a negative integer, 0, or a positive integer depending on whether the receiving object is less than, equal to, or greater than the specified object. If the specified object cannot be compared to the receiving object, the method throws a ClassCastException.
+When you define the _compareTo()_ method in your classes, you need to make sure that the return value of this method is -
 
-## Sort user-defined objects in ascending order
+* negative, if this object is less than the supplied object.
+* zero, if this object is equal to the supplied object.
+* positive, if this object is greater than the supplied object.
+Many predefined Java classes like _String, Date, LocalDate, LocalDateTime_ etc implement the Comparable interface to define the ordering of their instances.
+
+Comparable Interface provides default ordering for the objects of a class. This default ordering is also called the natural ordering of the objects.
+For Example, If the List consists of String elements, it will be sorted into alphabetical order. If it consists of Date elements, it will be sorted into chronological order. How does this happen? String and Date both implement the Comparable interface. Comparable implementations provide a natural ordering for a class, which allows objects of that class to be sorted automatically. 
+
+Let's see how to implement the Comparable interface in a user defined class and define the _compareTo()_ method to make the objects of that class comparable.
+
+## Sort User-Defined Objects in Ascending Order
+This is example demonstrate that we create list of person objects and we compare each persons age by using compateTo() method of Comparable Interface. In short, we are sorting persons by age in ascending order.
 ```java
 public class Person implements Comparable<Person> {
 
@@ -95,14 +86,20 @@ public class Person implements Comparable<Person> {
 		return (this.getAge() - otherPerson.getAge());
 	}
 }
-public class PersonSorterInASC {
+```
+```java
+import java.util.ArrayList;
 
+import java.util.Collections;
+import java.util.List;
+
+public class PersonSorterInASC {
 	public static void main(String[] args) {
 
 		sortUserDefinedObjectsInAsc();
 	}
 
-	private static void sortUserDefinedObjectsInAsc(){
+	private static void sortUserDefinedObjectsInAsc() {
 		List<Person> persons = new ArrayList<Person>();
 		Person person1 = new Person(59, "John", 40);
 		Person person12 = new Person(67, "Roger", 25);
@@ -114,19 +111,25 @@ public class PersonSorterInASC {
 		System.out.println("Before Sorting : " + persons);
 		Collections.sort(persons);
 		System.out.println("After Sorting : " + persons);
-		
-		Collections.sort(persons, Collections.reverseOrder());
-		
-		System.out.println(" Sort in decending order : " + persons);
-
 	}
 }
 ```
-## Sort user-defined objects in descending order
-The important part here is : 
+Output:
+```
+Before Sorting : [John, Roger, Steven]
+After Sorting : [Roger, Steven, John]
+```
+
+## Sort User-Defined Objects in Descending Order
+Java provides in build utility method _sort()_ and Comparator _Collections.reverseOrder()_ to sort the objects in descending order.
+
+### Collections.reverseOrder()
+Returns a comparator that imposes the reverse of the natural ordering on a collection of objects that implement the Comparable interface.
+
 ```java
 Collections.sort(persons, Collections.reverseOrder());
 ```
+This example demonstrates that we are sorting person objects by age in descending order.
 ```java
 public class PersonSorterInDESC {
 
@@ -151,39 +154,52 @@ public class PersonSorterInDESC {
 	}
 }
 ```
-## Sort String and Wrapper classes
-Let's see the soritng of String and Wrapper classes because these classes internally implement the Comparable interface.
+Output:
+```
+Before Sorting : [John, Roger, Steven]
+Sort in decending order : [John, Steven, Roger]
+```
+## Sort String and Wrapper Classes
+Let's see the soritng of String and Wrapper classes because these classes internally implement the _Comparable_ interface.
 
 ### Sort String objects
-```java
-private static void sortStringobjects() {
-		List<String> names = new ArrayList<>();
-		names.add("ABC");
-		names.add("ACB");
-		names.add("PQR");
-		names.add("CDQ");
 
-		System.out.println("Before Sorting : " + names);
-		Collections.sort(names);
-		System.out.println("After Sorting : " + names);
-	}
+```java
+List<String> names = new ArrayList<>();
+names.add("ABC");
+names.add("ACB");
+names.add("PQR");
+names.add("CDQ");
+
+System.out.println("Before Sorting : " + names);
+Collections.sort(names);
+System.out.println("After Sorting : " + names);
+```
+Output
+```
+Before Sorting : [ABC, ACB, PQR, CDQ]
+After Sorting : [ABC, ACB, CDQ, PQR]
 ```
 ### Sort Wrapper Class objects
 ```java
-private static void sortWrapperClassObjects() {
-	List<Integer> names = new ArrayList<>();
-	names.add(100);
-	names.add(20);
-	names.add(10);
-	names.add(50);
+List<Integer> names = new ArrayList<>();
+names.add(100);
+names.add(20);
+names.add(10);
+names.add(50);
 
-	System.out.println("Before Sorting : " + names);
-	Collections.sort(names);
-	System.out.println("After Sorting : " + names);
-}
+System.out.println("Before Sorting : " + names);
+Collections.sort(names);
+System.out.println("After Sorting : " + names);
 ```
+Output:
+```
+Before Sorting : [100, 20, 10, 50]
+After Sorting : [10, 20, 50, 100]
+```
+
 ## More Examples
-The following class representing a person's name implements `Comparable`
+The following class representing a person's name implements Comparable
 ```java
 public class Name implements Comparable<Name> {
     private final String firstName, lastName;
