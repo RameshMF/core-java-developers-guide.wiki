@@ -4,10 +4,26 @@ It contains _polymorphic algorithms_ that operate on collections, "wrappers", wh
 
 The methods of this class all throw a _NullPointerException_ if the collections or class objects provided to them are null.
 
+In this post, we will explore few useful Collections class methods with examples
+
+## java.util.Collections methods
+* _sort(List list)_
+* _sort(List list, Comparator<? super Project> c)_
+* _shuffle(List<?> list)_
+* _reverse(List<?> list)_
+* _rotate(List<?> list, int distance)_
+* _swap(List<?> list, int i, int j)_
+* _replaceAll(List list, String oldVal, String newVal)_
+* _copy(List<? super String> dest, List<? extends String> src)_
+* _Collections.binarySearch(list, "element 4")_
+* _frequency(Collection<?> c, Object o)_
+* _disjoint(Collection> c1, Collection> c2)_
+* _min(Collection extends ?> coll)_
+* _max(Collection extends ?> coll)_
 
 ## _java.util.Collections_ Class
 The Collections class provides static methods whose first argument is the collection on which the operation is to be performed The great majority of the algorithms provided by the Java platform operate on List instances, but a few of them operate on arbitrary Collection instances.
-We use Collections class to demonstrate below Algorithms with examples
+We use Collections class to demonstrate below Algorithms with examples:
 * Sorting
 * Shuffling
 * Routine Data Manipulation
@@ -257,7 +273,7 @@ Collections.copy(destList, list);
 ## Searching
 The _binarySearch_ algorithm searches for a specified element in a sorted List. This algorithm has two forms. The first takes a List and an element to search for (the "search key"). This form assumes that the List is sorted in ascending order according to the natural ordering of its elements. The second form takes a Comparator in addition to the List and the search key, and assumes that the List is sorted into ascending order according to the specified Comparator. The sort algorithm can be used to sort the List prior to calling binarySearch. 
 Example:
-```
+```java
 private static void searchingAlgorithmsDemo() {
 	List<String> list = new LinkedList<>();
 	list.add("element 2");
