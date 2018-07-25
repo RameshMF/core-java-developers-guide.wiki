@@ -4,35 +4,29 @@ In this guide, JDK 8 features are used to loop over the map.
 
 ## What will we learn?
 
-1. Map interface Overview 
-2. HashMap class Overview
-3. Creating a HashMap and Adding key-value pairs to it
-* put(String key, Integer value)
-* putIfAbsent(String key, Integer value)
-4. HashMap API's for accessing keys and modifying their associated value
-* isEmpty()
-* size()
-* containsKey(Object key)
-* containsValue(Object value)
-* get(Object key)
-
-5. HashMap remove API's with Examples
-* remove(Object key)
-* remove(Object key, Object value)
-
-6. HashMap demonstration for null keys and null values
-
-7. How to perform range view operations in Map?
-* keySet()
-* values()
-* entrySet()
-
-8. Different ways to iterate over Map
-
-9. How to store multiple values in Map?
-
-10. Java 8 forEach() method with Map
-11.Synchronizing Access to Java HashMap
+1. _Map interface Overview _
+2. _HashMap class Overview_
+3. _Creating a HashMap and Adding key-value pairs to it_
+* _put(String key, Integer value)_
+* _putIfAbsent(String key, Integer value)_
+4. _HashMap API's for accessing keys and modifying their associated value_
+* _isEmpty()_
+* _size()_
+* _containsKey(Object key)_
+* _containsValue(Object value)_
+* _get(Object key)_
+5. _HashMap remove API's with Examples_
+* _remove(Object key)_
+* _remove(Object key, Object value)_
+6. _HashMap demonstration for null keys and null values_
+7. _How to perform range view operations in Map?_
+* _keySet()_
+* _values()_
+* _entrySet()_
+8. _Different ways to iterate over Map_
+9. _How to store multiple values in Map?_
+10. _Java 8 forEach() method with Map_
+11. _Synchronizing Access to Java HashMap_
 
 ## 1. Map interface Overview
 1. A Map is an object that maps keys to values. Each key and value pair is known as an entry. Map contains only unique keys.
