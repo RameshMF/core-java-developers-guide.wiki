@@ -323,7 +323,7 @@ Output
 [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
 ```
 
-Removing elements from an ArrayList
+## Removing elements from an ArrayList
 ArrayList class provides many methods to remove elements from List based on requirement.
 Let's discuss all the remove methods that ArrayList offers.
 
