@@ -1,6 +1,15 @@
 In this guide, we’re going to take a look at HashSet class from Java Collections Framework.
 
-In this guide, JDK 8 features are used to loop over the list of elements.
+We will learn all the APIs that _HashSet_ implementation offers. 
+
+HashSet class implements the _Set_ interface, backed by a hash table (actually a HashMap instance). It makes no guarantees as to the iteration order of the set; in particular, it does not guarantee that the order will remain constant over time. This class permits the null element.
+
+_HashSet_ implementation is not synchronized - If multiple threads access a hash set concurrently, and at least one of the threads modifies the set, it must be synchronized externally. 
+
+Example:
+```java
+   Set s = Collections.synchronizedSet(new HashSet(...));
+```
 
 ## What will we learn?
 
@@ -30,7 +39,7 @@ In this guide, JDK 8 features are used to loop over the list of elements.
 ## Set interface Overview
 * The Set interface contains only methods inherited from Collection interface and adds the restriction that duplicate elements are prohibited.
 * A Set that contains no duplicate elements. More formally, sets contain no pair of elements e1 and e2 such that e1.equals(e2), and at most one null element.
-* As implied by its name, this interface models the mathematical set abstraction.
+* As implied by its name, this interface model the mathematical set abstraction.
 * Set does not guarantee an insertion order.
 ## HashSet class Overview
 Java HashSet class is used to create a collection that uses a hash table for storage. It inherits the AbstractSet class and implements Set interface.
