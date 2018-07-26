@@ -1,4 +1,9 @@
-In this guide, we see the Implementation of LinkedHashSet class using examples.
+In this guide, we will learn the _LinkedHashSet_ class implementation of the _Set_ interface with examples.
+
+LinkedHashSet Class is a Hash table and linked list implementation of the Set interface, with predictable iteration order. This implementation differs from HashSet in that it maintains a doubly-linked list running through all of its entries. This linked list defines the iteration ordering, which is the order in which elements were inserted into the set (insertion-order).
+
+This guide covers all the important LinkedHashSet class APIs with examples.
+
 
 ## What will we learn?
 
@@ -12,7 +17,7 @@ In this guide, we see the Implementation of LinkedHashSet class using examples.
 
 
 ## Overview of LinkedHashSet class
-* Java LinkedHashSet class is a Hash table and Linked list implementation of the Set interface.
+* Java LinkedHashSet class is a Hashtable and Linked list implementation of the Set interface.
 * Contains unique elements only like HashSet.
 * Provides all optional set operations, and permits null elements.
 * Maintains insertion order.
