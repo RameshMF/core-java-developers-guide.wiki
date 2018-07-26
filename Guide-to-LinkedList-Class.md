@@ -119,11 +119,12 @@ System.out.println("Removed the last element " + element + " => " + fruitList);
 ```
 ### remove(Object o)
 Remove the first occurrence of the specified element from the LinkedList
+``java
 boolean isRemoved = fruitList.remove("banana");
 if(isRemoved) {
 	System.out.println("Removed banana => " + fruitList);
 }
-
+```
 ### removeIf(Predicate<? super String> filter)
 Removes all of the elements of this collection that satisfy the given predicate. Errors or runtime exceptions thrown during iteration or by the predicate are relayed to the caller.
 ```java
