@@ -119,7 +119,7 @@ System.out.println("Removed the last element " + element + " => " + fruitList);
 ```
 ### remove(Object o)
 Remove the first occurrence of the specified element from the LinkedList
-``java
+```java
 boolean isRemoved = fruitList.remove("banana");
 if(isRemoved) {
 	System.out.println("Removed banana => " + fruitList);
