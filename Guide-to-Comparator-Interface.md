@@ -1,5 +1,5 @@
 ## Overview of Comparator Interface
-The _Comparable_ interface that we learned in previous guide defines a default ordering for the objects of a class. This default ordering is also called the natural ordering of the objects.
+The _Comparable_ interface that we learned in the previous guide defines a default ordering for the objects of a class. This default ordering is also called the natural ordering of the objects.
 
 What if you want to sort some objects in an order other than their natural ordering? Or what if you want to sort some objects that don't implement _Comparable_? To do either of these things, you'll need to provide a _Comparator_ — an object that encapsulates an ordering. Like the Comparable interface, the Comparator interface consists of a single method.
 ```java
@@ -83,7 +83,8 @@ employees.add(new Employee(1009, "Steve", 100000.00, LocalDate.of(2016, 5, 18)))
 
 // Chaining multiple Comparators
 // Sort by Salary. If Salary is same then sort by Name
-Collections.sort(employees, Comparator.comparingDouble(Employee::getSalary).thenComparing(Employee::getName));
+Collections.sort(employees, Comparator.comparingDouble(Employee::getSalary)
+                            .thenComparing(Employee::getName));
 System.out.println("\nEmployees (Sorted by Salary and Name) : " + employees);
 ```
 ## Complete Example for Reference
@@ -124,24 +125,47 @@ public class ComparatorExample {
 
         // Chaining multiple Comparators
         // Sort by Salary. If Salary is same then sort by Name
-        Collections.sort(employees, Comparator.comparingDouble(Employee::getSalary).thenComparing(Employee::getName));
+        Collections.sort(employees, Comparator.comparingDouble(Employee::getSalary)
+                                    .thenComparing(Employee::getName));
         System.out.println("\nEmployees (Sorted by Salary and Name) : " + employees);
     }
 }
 ```
 Output:
 ```
-Employees : [Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10}, Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}, Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}, Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}]
+Employees : [Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10},
+Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}, 
+Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28},
+Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}]
 
-Employees (Sorted by Name) : [Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}, Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}, Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10}, Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}]
+Employees (Sorted by Name) : 
+[Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19},
+ Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}, 
+Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10},
+ Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}]
 
-Employees (Sorted by Salary) : [Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}, Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10}, Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}, Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}]
+Employees (Sorted by Salary) : 
+[Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}, 
+Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10},
+ Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}, 
+Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}]
 
-Employees (Sorted by JoiningDate) : [Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10}, Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}, Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}, Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}]
+Employees (Sorted by JoiningDate) : 
+[Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10}, Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18},
+ Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}, 
+Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}]
 
-Employees (Sorted by Name in descending order) : [Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}, Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10}, Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}, Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}]
+Employees (Sorted by Name in descending order) : 
+[Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18},
+ Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10},
+ Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}, 
+Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}]
 
-Employees (Sorted by Salary and Name) : [Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19}, Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10}, Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}, Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}]
+Employees (Sorted by Salary and Name) : 
+[Employee{id=1004, name='Chris', salary=95000.5, joiningDate=2017-03-19},
+ Employee{id=1010, name='Rajeev', salary=100000.0, joiningDate=2010-07-10},
+ Employee{id=1009, name='Steve', salary=100000.0, joiningDate=2016-05-18}, 
+Employee{id=1015, name='David', salary=134000.0, joiningDate=2017-09-28}]
 ```
 ## More Examples
 ```java
@@ -185,7 +209,7 @@ public class JLEComparatorExample {
 		// Use forEach method added in java 8
 		System.out.println(" sort persons by age in ascending order");
 		listOfPerson.forEach(
-				(person) -> System.out.println(" Person name : " + person.getName()));
+	        (person) -> System.out.println(" Person name : " + person.getName()));
 	}
 }
 
