@@ -43,7 +43,7 @@ public static boolean isNotEmptyMap(Map<?, ?> map) {
 	return !isEmptyMap(map);
 }
 ```
-Note that this method internally class isEmptyMap()_ method.
+Note that this method internally class _isEmptyMap()_ method.
 
 ### 5. _toObjectArray(Object source)_
 
@@ -110,8 +110,9 @@ public static <K, V> void mergePropertiesIntoMap(Properties props, Map<K, V> map
 ```
 ### 8. _contains(Iterator<?> iterator, Object element)_
 
- Check whether the given Iterator contains the given element.
-``java
+Check whether the given Iterator contains the given element.
+```java
+
 public static boolean contains(Iterator<?> iterator, Object element) {
 	if (iterator != null) {
 		while (iterator.hasNext()) {
@@ -123,8 +124,8 @@ public static boolean contains(Iterator<?> iterator, Object element) {
 	}
 	return false;
 }
-```
 
+```
 ### 9. _containsInstance(Collection<?> collection, Object element)_
 
 Check whether the given Collection contains the given element instance. 
