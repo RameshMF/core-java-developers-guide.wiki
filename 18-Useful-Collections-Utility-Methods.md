@@ -1,4 +1,4 @@
-In this article, we will learn the useful Collections utility methods. You can use these Collections utility methods in your day to day project work. This post provides a list of 27 useful and commonly used Collections utility methods.
+In this article, we will learn the useful Collections utility methods. You can use these Collections utility methods in your day to day project work. This post provides a list of 18 useful and commonly used Collections utility methods.
 
 Utility methods perform common, often reused functions and they don't require to have object level state, that is they tend to be global functions.
 
