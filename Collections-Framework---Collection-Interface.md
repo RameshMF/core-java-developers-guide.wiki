@@ -38,18 +38,18 @@ public class CreateCollectionInterfaceExample {
 ```
 ##  Collection Interface Methods/APIs
 * _boolean add(E e)_ - Ensures that this collection contains the specified element (optional operation).
-*_ boolean addAll(Collection<? extends E> c)_ - Adds all of the elements in the specified collection to this collection (optional operation).
+* _boolean addAll(Collection<? extends E> c)_ - Adds all of the elements in the specified collection to this collection (optional operation).
 * _void	clear()_- Removes all of the elements from this collection (optional operation).
 * _boolean contains(Object o)_- Returns true if this collection contains the specified element.
 * _boolean containsAll(Collection<?> c)_- Returns true if this collection contains all of the elements in the specified collection.
-*_ boolean equals(Object o)_- Compares the specified object with this collection for equality.
+* _boolean equals(Object o)_- Compares the specified object with this collection for equality.
 * _int	hashCode()_ - Returns the hash code value for this collection.
 * _boolean isEmpty()_ - Returns true if this collection contains no elements.
 * _Iterator<E> iterator()_- Returns an iterator over the elements in this collection.
 * _default Stream<E> parallelStream()_- Returns a possibly parallel Stream with this collection as its source.
 * _boolean remove(Object o)_- Removes a single instance of the specified element from this collection, if it is present (optional operation).
 * _boolean removeAll(Collection<?> c)_- Removes all of this collection's elements that are also contained in the specified collection (optional operation).
-*_ default boolean removeIf(Predicate<? super E> filter)_- Removes all of the elements of this collection that satisfy the given predicate.
+* _default boolean removeIf(Predicate<? super E> filter)_- Removes all of the elements of this collection that satisfy the given predicate.
 * _boolean retainAll(Collection<?> c)_- Retains only the elements in this collection that are contained in the specified collection (optional operation).
 * _int size()_ - Returns the number of elements in this collection.
 * _default Spliterator<E> spliterator()_ - Creates a Spliterator over the elements in this collection.
