@@ -1,3 +1,4 @@
+## Overview of SortedSet Interface
 A SortedSet is a Set that maintains its elements in ascending order, sorted according to the elements' natural ordering or according to a [Comparator](http://www.javaguides.net/2018/07/guide-to-comparator-interface.html) provided at SortedSet creation time. In addition to the normal Set operations, the SortedSet interface provides operations for the following:
 
 * _Range view_ — allows arbitrary range operations on the sorted set
@@ -20,7 +21,7 @@ public interface SortedSet<E> extends Set<E> {
     Comparator<? super E> comparator();
 }
 ```
-SortedSet Interface Example
+## SortedSet Interface Example
 
 This example demonstrates the few API of SortedSet Interface using TreeSet implementation class.
 ```java
@@ -64,6 +65,8 @@ tailSet :[Orange, Pineapple]
 ```
 
 ## SortedSet Interface Hierarchy Diagram
+
+Diagram
 
 ## SortedSet Interface APIs/Methods
 
