@@ -1,4 +1,5 @@
-A SortedMap is a Map that maintains its entries in ascending order, sorted according to the keys' natural ordering, or according to a [Comparator](http://www.javaguides.net/2018/07/guide-to-comparator-interface.html) provided at the time of the SortedMap creation.
+## Overview of SortedMap Interface
+A _SortedMap_ is a Map that maintains its entries in ascending order, sorted according to the keys natural ordering, or according to a [Comparator](http://www.javaguides.net/2018/07/guide-to-comparator-interface.html) provided at the time of the SortedMap creation.
 
 The SortedMap interface provides operations for normal Map operations and for the following:
 
@@ -17,7 +18,7 @@ public interface SortedMap<K, V> extends Map<K, V>{
     K lastKey();
 }
 ```
-SortedMap Interface Example
+## SortedMap Interface Example
 
 This example demonstrates the few API of SortedMap Interface using TreeSet implementation class.
 * _firstKey()_
@@ -65,7 +66,7 @@ tailMap : {java=.java, kotlin=.kt, python=.py}
 headMap : {c++=.cpp, golang=.go}
 ```
 ## SortedMap Interface Hierarchy Diagram
-
+diagram here
 ## SortedMap Interface APIs/Methods
 * _Comparator<? super K>	comparator()_ - Returns the comparator used to order the keys in this map, or null if this map uses the natural ordering of its keys.
 * _Set<Map.Entry<K,V>>	entrySet()_ - Returns a Set view of the mappings contained in this map.
