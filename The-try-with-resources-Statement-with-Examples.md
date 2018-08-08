@@ -1,3 +1,5 @@
+In this article, we will discuss the _try-with-resources_ statement in depth with examples, how it works, demonstration of _try-with-resources_ statement and more hands on examples using File IO classes.
+
 ## What We will Learn?
 
 1. What is _try-with-resources_ statement?
