@@ -1,4 +1,4 @@
-Overview of List Interface
+## Overview of List Interface
 * Elements of the lists are ordered using Zero based index.
 * You can access the elements of lists using an integer index - get() API
 * An ordered collection (also known as a sequence). It guarantees insertion order.
@@ -6,7 +6,7 @@ Overview of List Interface
 * It guarantees insertion order so a user can access elements by their integer index (position in the list), and search for elements in the list.
 * A list may contain multiple null elements.
 
-## List Interface Simple Example
+## _List_ Interface Simple Example
 ```java
 import java.util.ArrayList;
 import java.util.List;
