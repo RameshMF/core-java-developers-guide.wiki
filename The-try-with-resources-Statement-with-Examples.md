@@ -288,3 +288,4 @@ public class FileWritterExample {
 	}
 }
 ```
+One more additional point is the close method of the _Closeable_ interface throws exceptions of type _IOException_ while the close method of the AutoCloseable interface throws exceptions of type _Exception_. Consequently, subclasses of the _AutoCloseable_ interface can override this behavior of the close method to throw specialized exceptions, such as _IOException_, or no exception at all.
