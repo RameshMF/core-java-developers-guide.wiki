@@ -189,7 +189,7 @@ Note that _ArithmeticException_ exception is thrown after closing resources. Thi
 ## 7. try-with-resources Statement with File IO Examples
 Let's discuss few more examples using File IO classes.
 
-### BufferedInputStream and BufferedOutputStream Example
+### _try-with-resources_ statement with BufferedInputStream example
 ```java
 import java.io.BufferedInputStream;
 import java.io.FileInputStream;
@@ -209,6 +209,8 @@ public class BufferedInputStreamExample {
 	}
 }
 ```
+### _try-with-resources_ statement with BufferedOutputStream Example
+
 ```java
 import java.io.BufferedOutputStream;
 import java.io.File;
@@ -236,7 +238,7 @@ public class BufferedOutputStreamExample {
 	}
 }
 ```
-DataInputStream Example
+### _try-with-resources_ statement with  DataInputStream example
 ```java
 import java.io.DataInputStream;
 import java.io.FileInputStream;
@@ -261,7 +263,7 @@ public class DataInputStreamExample {
 	}
 }
 ```
-### FileWritter Example
+### _try-with-resources_ statement with  FileWritter example
 ```java
 import java.io.File;
 import java.io.FileWriter;
