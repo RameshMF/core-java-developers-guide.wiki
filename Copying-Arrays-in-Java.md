@@ -52,6 +52,7 @@ The output from this program is:
 caffein
 ```
 Let's see one more example using integer array.
+```java
 /**
  * This class shows different methods for copy array in java
  * @author javaguides.net
