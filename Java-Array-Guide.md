@@ -2,7 +2,11 @@
 * The length of an array is established when the array is created. After creation, its length is fixed.
 * As we know Array is a data structure where we store similar elements and Arraya starts from index 0.
 * Each item in an array is called an element, and each element is accessed by its numerical index.
-
+* Since arrays are objects in Java, we can find their length using member _length_.
+* A Java array variable can also be declared like other variables with _[]_ after the data type.
+* The variables in the array are ordered and each have an index beginning from 0.
+* Java array can be also be used as a static field, a local variable or a method parameter.
+* The size of an array must be specified by an _int_ value and not _long or short_.
 ## Advantage of Java Array
 * **Code Optimization:** It makes the code optimized, we can retrieve or sort the data easily.
 * **Random access:** We can get any data located at any index position.
