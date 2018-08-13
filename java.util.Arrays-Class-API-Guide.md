@@ -275,7 +275,7 @@ fillArray (before): [0, 0, 0, 0, 0]
 fillArray (after): [1, 1, 1, 1, 1]
 ```
 
-### Sorting an Array
+## Sorting an Array
 * static void	sort(byte[] a) - Sorts the specified array into ascending numerical order.
 * static void	sort(byte[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
 * static void	sort(char[] a) - Sorts the specified array into ascending numerical order.
@@ -392,7 +392,7 @@ Original Array : [2018-08-13, 2017-12-12]
 Sorted Array : [2017-12-12, 2018-08-13]
 ```
 
-### String Representation of an Array
+## String Representation of an Array
 * static String	toString(boolean[] a) - Returns a string representation of the contents of the specified array.
 * static String	toString(byte[] a) - Returns a string representation of the contents of the specified array.
 * static String	toString(char[] a) - Returns a string representation of the contents of the specified array.
