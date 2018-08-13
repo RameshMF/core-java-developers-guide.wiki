@@ -29,7 +29,7 @@ _java.util.Arrays_ class provides lot's of methods but in this guide we cover fr
 ### Copies an Array
 * static int[]	copyOf(int[] original, int newLength) - Copies the specified array, truncating or padding with zeros (if necessary) so the copy has the specified length.
 
-###Check Two Arrays are Deeply equal
+### Check Two Arrays are Deeply equal
 * static boolean	deepEquals(Object[] a1, Object[] a2) - Returns true if the two specified arrays are deeply equal to one another.
 
 ### Filling values in an Array
@@ -240,7 +240,7 @@ Output:
 Source array = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 Copy First five elements of array. Result array = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 ```
-###Check Two Arrays are Deeply equal
+### Check Two Arrays are Deeply equal
 * static boolean	deepEquals(Object[] a1, Object[] a2) - Returns true if the two specified arrays are deeply equal to one another.
 
 ```java
@@ -393,15 +393,15 @@ Sorted Array : [2017-12-12, 2018-08-13]
 ```
 
 ### String Representation of an Array
-_static String	toString(boolean[] a) - Returns a string representation of the contents of the specified array._
-_static String	toString(byte[] a) - Returns a string representation of the contents of the specified array._
-_static String	toString(char[] a) - Returns a string representation of the contents of the specified array._
-_static String	toString(double[] a) - Returns a string representation of the contents of the specified array._
-_static String	toString(float[] a) - Returns a string representation of the contents of the specified array._
-_static String	toString(int[] a) - Returns a string representation of the contents of the specified array._
-_static String	toString(long[] a) - Returns a string representation of the contents of the specified array._
-_static String	toString(Object[] a) - Returns a string representation of the contents of the specified array._
-_static String	toString(short[] a) - Returns a string representation of the contents of the specified array._
+* static String	toString(boolean[] a) - Returns a string representation of the contents of the specified array.
+* static String	toString(byte[] a) - Returns a string representation of the contents of the specified array.
+* static String	toString(char[] a) - Returns a string representation of the contents of the specified array.
+* static String	toString(double[] a) - Returns a string representation of the contents of the specified array.
+* static String	toString(float[] a) - Returns a string representation of the contents of the specified array.
+* static String	toString(int[] a) - Returns a string representation of the contents of the specified array.
+* static String	toString(long[] a) - Returns a string representation of the contents of the specified array.
+* static String	toString(Object[] a) - Returns a string representation of the contents of the specified array.
+* static String	toString(short[] a) - Returns a string representation of the contents of the specified array.
 ```java
 /**
  * java.util.Arrays Class API examples
@@ -430,12 +430,25 @@ public class ArraysJavaUtilClass {
 
 		// Sorts the specified array into ascending numerical order.
 		long[] longArray = { 1, 3, 2, 5, 4 };
-		System.out.println(" long Array toStringy : " + Arrays.toString(longArray));
+		System.out.println(" long Array toString : " + Arrays.toString(longArray));
 
 		// Sorts the specified array into ascending numerical order.
 		float[] floatArray = { 1.1f, 1.5f, 1.4f };
 		System.out.println(" float Array toString : " + Arrays.toString(floatArray));
+		
+		String[] strArray = { "abc", "cdf", "pqr" };
+		System.out.println("string Array toString : " + Arrays.toString(strArray));
 
 	}
 }
+```
+Output:
+```
+ int Array toString : [3, 1, 2, 4]
+ byte Array toString : [1, 3, 2, 1, 5]
+ char Array toString : [a, d, c, b]
+ double Array toString : [0.1, 0.3, 0.2]
+ long Array toString : [1, 3, 2, 5, 4]
+ float Array toString : [1.1, 1.5, 1.4]
+ string Array toString : [abc, cdf, pqr]
 ```
