@@ -1,5 +1,5 @@
 ## Arrays Class Overview
-The _java.util.Arrays_ class contains a static factory that allows arrays to be viewed as lists.Following are the important points about Arrays −
+The _java.util.Arrays_ class contains a static factory that allows arrays to be viewed as lists. Following are the important points about Arrays −
 
 1. This class contains various methods for manipulating arrays (such as sorting and searching).
 
@@ -15,56 +15,56 @@ public class Arrays
 
 _java.util.Arrays_ class provides lot's of methods but in this guide we cover frequently used and important Arrays class methods.
 ### Convert Array to List
-* _static <T> List<T>	asList(T... a)_ - Returns a fixed-size list backed by the specified array.
+* _static <T> List<T> asList(T... a)_ - Returns a fixed-size list backed by the specified array.
 ### Searching an Array
-* static int	binarySearch(byte[] a, byte key) - Searches the specified array of bytes for the specified value using the binary search algorithm.
-* static int	binarySearch(char[] a, char key) - Searches the specified array of chars for the specified value using the binary search algorithm.
-* static int	binarySearch(double[] a, double key) - Searches the specified array of doubles for the specified value using the binary search algorithm.
-* static int	binarySearch(float[] a, float key) - Searches the specified array of floats for the specified value using the binary search algorithm.
-* static int	binarySearch(int[] a, int key) - Searches the specified array of ints for the specified value using the binary search algorithm.
-* static int	binarySearch(long[] a, long key) - Searches the specified array of longs for the specified value using the binary search algorithm.
-* static int	binarySearch(Object[] a, Object key) - Searches the specified array for the specified object using the binary search algorithm.
-* static int	binarySearch(short[] a, short key) - Searches the specified array of shorts for the specified value using the binary search algorithm.
-* static <T> int	binarySearch(T[] a, T key, Comparator<? super T> c) - Searches the specified array for the specified object using the binary search algorithm.
+* _static int binarySearch(byte[] a, byte key)_ - Searches the specified array of bytes for the specified value using the binary search algorithm.
+* _static int binarySearch(char[] a, char key)_ - Searches the specified array of chars for the specified value using the binary search algorithm.
+* _static int binarySearch(double[] a, double key)_ - Searches the specified array of doubles for the specified value using the binary search algorithm.
+* _static int binarySearch(float[] a, float key)_ - Searches the specified array of floats for the specified value using the binary search algorithm.
+* _static int binarySearch(int[] a, int key)_ - Searches the specified array of ints for the specified value using the binary search algorithm.
+* _static int binarySearch(long[] a, long key)_ - Searches the specified array of longs for the specified value using the binary search algorithm.
+* _static int	binarySearch(Object[] a, Object key)_ - Searches the specified array for the specified object using the binary search algorithm.
+* _static int binarySearch(short[] a, short key)_ - Searches the specified array of shorts for the specified value using the binary search algorithm.
+* _static <T> int binarySearch(T[] a, T key, Comparator<? super T> c)_ - Searches the specified array for the specified object using the binary search algorithm.
 ### Copies an Array
-* static int[]	copyOf(int[] original, int newLength) - Copies the specified array, truncating or padding with zeros (if necessary) so the copy has the specified length.
+* _static int[]	copyOf(int[] original, int newLength)_ - Copies the specified array, truncating or padding with zeros (if necessary) so the copy has the specified length.
 
 ### Check Two Arrays are Deeply equal
-* static boolean	deepEquals(Object[] a1, Object[] a2) - Returns true if the two specified arrays are deeply equal to one another.
+* _static boolean deepEquals(Object[] a1, Object[] a2)_ - Returns true if the two specified arrays are deeply equal to one another.
 
 ### Filling values in an Array
-* static void	fill(int[] a, int val) - Assigns the specified int value to each element of the specified array of ints.
+* _static void fill(int[] a, int val)_ - Assigns the specified int value to each element of the specified array of ints.
 
 ### Sorting an Array
-* static void	sort(byte[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(byte[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
+* _static void	sort(byte[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(byte[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
 * static void	sort(char[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(char[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(double[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(double[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(float[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(float[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(int[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(int[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(long[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(long[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(Object[] a) - Sorts the specified array of objects into ascending order, according to the natural ordering of its elements.
-* static void	sort(Object[] a, int fromIndex, int toIndex) - Sorts the specified range of the specified array of objects into ascending order, according to the natural ordering of its elements.
-* static void	sort(short[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(short[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static <T> void	sort(T[] a, Comparator<? super T> c) - Sorts the specified array of objects according to the order induced by the specified comparator.
-* static <T> void	sort(T[] a, int fromIndex, int toIndex, Comparator<? super T> c) - Sorts the specified range of the specified array of objects according to the order induced by the specified comparator.
+* _static void	sort(char[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(double[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(double[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(float[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(float[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(int[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(int[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(long[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(long[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(Object[] a)_ - Sorts the specified array of objects into ascending order, according to the natural ordering of its elements.
+* _static void	sort(Object[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the specified array of objects into ascending order, according to the natural ordering of its elements.
+* _static void	sort(short[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(short[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static <T> void sort(T[] a, Comparator<? super T> c)_ - Sorts the specified array of objects according to the order induced by the specified comparator.
+* _static <T> void sort(T[] a, int fromIndex, int toIndex, Comparator<? super T> c)_ - Sorts the specified range of the specified array of objects according to the order induced by the specified comparator.
 
 ### String Representation of an Array
-* static String	toString(boolean[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(byte[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(char[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(double[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(float[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(int[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(long[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(Object[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(short[] a) - Returns a string representation of the contents of the specified array.
+* _static String toString(boolean[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(byte[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(char[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(double[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(float[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(int[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(long[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(Object[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(short[] a)_ - Returns a string representation of the contents of the specified array.
 
 ## Convert Array to List
 * _static <T> List<T>	asList(T... a)_ - Returns a fixed-size list backed by the specified array.
@@ -141,15 +141,15 @@ Output:
 ## 2. Searching an Array
 Arrays class provides many overloaded search() methods to search the specified array for the specified object using the binary search algorithm.
 
-* static int	binarySearch(byte[] a, byte key) - Searches the specified array of bytes for the specified value using the binary search algorithm.
-* static int	binarySearch(char[] a, char key) - Searches the specified array of chars for the specified value using the binary search algorithm.
-* static int	binarySearch(double[] a, double key) - Searches the specified array of doubles for the specified value using the binary search algorithm.
-* static int	binarySearch(float[] a, float key) - Searches the specified array of floats for the specified value using the binary search algorithm.
-* static int	binarySearch(int[] a, int key) - Searches the specified array of ints for the specified value using the binary search algorithm.
-* static int	binarySearch(long[] a, long key) - Searches the specified array of longs for the specified value using the binary search algorithm.
-* static int	binarySearch(Object[] a, Object key) - Searches the specified array for the specified object using the binary search algorithm.
-* static int	binarySearch(short[] a, short key) - Searches the specified array of shorts for the specified value using the binary search algorithm.
-* static <T> int	binarySearch(T[] a, T key, Comparator<? super T> c) - Searches the specified array for the specified object using the binary search algorithm.
+* _static int binarySearch(byte[] a, byte key)_ - Searches the specified array of bytes for the specified value using the binary search algorithm.
+* _static int binarySearch(char[] a, char key)_ - Searches the specified array of chars for the specified value using the binary search algorithm.
+* _static int binarySearch(double[] a, double key)_ - Searches the specified array of doubles for the specified value using the binary search algorithm.
+* _static int binarySearch(float[] a, float key)_ - Searches the specified array of floats for the specified value using the binary search algorithm.
+* _static int binarySearch(int[] a, int key)_ - Searches the specified array of ints for the specified value using the binary search algorithm.
+* _static int binarySearch(long[] a, long key)_ - Searches the specified array of longs for the specified value using the binary search algorithm.
+* _static int	binarySearch(Object[] a, Object key)_ - Searches the specified array for the specified object using the binary search algorithm.
+* _static int binarySearch(short[] a, short key)_ - Searches the specified array of shorts for the specified value using the binary search algorithm.
+* _static <T> int binarySearch(T[] a, T key, Comparator<? super T> c)_ - Searches the specified array for the specified object using the binary search algorithm.
 
 Example: This example demonstrate the usage of above all search methods.
 
@@ -211,7 +211,7 @@ public class ArraysJavaUtilClass {
 }
 ```
 ### Copies an Array
-* static int[]	copyOf(int[] original, int newLength) - Copies the specified array, truncating or padding with zeros (if necessary) so the copy has the specified length.
+* _static int[]	copyOf(int[] original, int newLength)_ - Copies the specified array, truncating or padding with zeros (if necessary) so the copy has the specified length.
 
 If you want to copy first few elements of an array or full copy of array, you can use this method. Obviously it’s not versatile like _System.arraycopy()_ but it’s also not confusing and easy to use. This method internally use System _arraycopy()_ method.
 ```java
@@ -241,7 +241,7 @@ Source array = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 Copy First five elements of array. Result array = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 ```
 ### Check Two Arrays are Deeply equal
-* static boolean	deepEquals(Object[] a1, Object[] a2) - Returns true if the two specified arrays are deeply equal to one another.
+* _static boolean	deepEquals(Object[] a1, Object[] a2)_ - Returns true if the two specified arrays are deeply equal to one another.
 
 ```java
 String[] strArray1 = { "abc", "cdf", "pqr" };
@@ -276,24 +276,24 @@ fillArray (after): [1, 1, 1, 1, 1]
 ```
 
 ## Sorting an Array
-* static void	sort(byte[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(byte[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
+* _static void	sort(byte[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(byte[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
 * static void	sort(char[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(char[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(double[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(double[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(float[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(float[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(int[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(int[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(long[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(long[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static void	sort(Object[] a) - Sorts the specified array of objects into ascending order, according to the natural ordering of its elements.
-* static void	sort(Object[] a, int fromIndex, int toIndex) - Sorts the specified range of the specified array of objects into ascending order, according to the natural ordering of its elements.
-* static void	sort(short[] a) - Sorts the specified array into ascending numerical order.
-* static void	sort(short[] a, int fromIndex, int toIndex) - Sorts the specified range of the array into ascending order.
-* static <T> void	sort(T[] a, Comparator<? super T> c) - Sorts the specified array of objects according to the order induced by the specified comparator.
-* static <T> void	sort(T[] a, int fromIndex, int toIndex, Comparator<? super T> c) - Sorts the specified range of the specified array of objects according to the order induced by the specified comparator.
+* _static void	sort(char[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(double[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(double[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(float[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(float[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(int[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(int[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(long[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(long[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static void	sort(Object[] a)_ - Sorts the specified array of objects into ascending order, according to the natural ordering of its elements.
+* _static void	sort(Object[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the specified array of objects into ascending order, according to the natural ordering of its elements.
+* _static void	sort(short[] a)_ - Sorts the specified array into ascending numerical order.
+* _static void	sort(short[] a, int fromIndex, int toIndex)_ - Sorts the specified range of the array into ascending order.
+* _static <T> void sort(T[] a, Comparator<? super T> c)_ - Sorts the specified array of objects according to the order induced by the specified comparator.
+* _static <T> void sort(T[] a, int fromIndex, int toIndex, Comparator<? super T> c)_ - Sorts the specified range of the specified array of objects according to the order induced by the specified comparator.
 
 Arrays class provides many sort() overloaded methods and below is the example to demonstrate few of these methods.
 
@@ -393,15 +393,15 @@ Sorted Array : [2017-12-12, 2018-08-13]
 ```
 
 ## String Representation of an Array
-* static String	toString(boolean[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(byte[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(char[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(double[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(float[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(int[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(long[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(Object[] a) - Returns a string representation of the contents of the specified array.
-* static String	toString(short[] a) - Returns a string representation of the contents of the specified array.
+* _static String toString(boolean[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(byte[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(char[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(double[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(float[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(int[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(long[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(Object[] a)_ - Returns a string representation of the contents of the specified array.
+* _static String	toString(short[] a)_ - Returns a string representation of the contents of the specified array.
 ```java
 /**
  * java.util.Arrays Class API examples
