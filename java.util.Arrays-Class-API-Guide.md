@@ -1,4 +1,4 @@
-## Overview
+## Arrays Class Overview
 The _java.util.Arrays_ class contains a static factory that allows arrays to be viewed as lists.Following are the important points about Arrays −
 
 1. This class contains various methods for manipulating arrays (such as sorting and searching).
