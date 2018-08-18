@@ -1,8 +1,11 @@
-_Autoboxing_ is the automatic conversion that the Java compiler makes between the primitive types and their corresponding object wrapper classes.For example, converting an int to an Integer, a double to a Double, and so on.
+In this article, we will discuss what is auto-boxing and unboxing with examples.
 
+_Autoboxing_ is the automatic conversion that the Java compiler makes between the primitive types and their corresponding object wrapper classes.For example, converting an int to an Integer, a double to a Double, and so on. The reverse i.e 
 Unwrapping the object into corresponding primitive data is called Unboxing.
 
-## Autoboxing Example
+## Autoboxing
+_Autoboxing_ is the automatic conversion that the Java compiler makes between the primitive types and their corresponding object wrapper classes.For example, converting an int to an Integer, a double to a Double, and so on.
+### Autoboxing Example
 This program demonstrate the auto-boxing of all the primitive types.
 ```java
 /**
@@ -107,6 +110,8 @@ public class BoxingExample {
 	}
 }
 ```
+Output:
+```
 100
 100
 200
@@ -116,9 +121,9 @@ public class BoxingExample {
 false
 C
 ```
-Auto-Unboxing Example:
+## Auto-Unboxing
 Compiler implicitly converts wrapper object to corresponding primitive data if you assign wrapper object to primitive type variable.
-
+### Auto-Unboxing Example
 Example: This program demonstrate the usage of Auto-unboxing in Java.
 ```java
 /**
