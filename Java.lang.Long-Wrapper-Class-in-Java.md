@@ -17,14 +17,14 @@ Long x = new Long(l);
 Long y = new Long(str);
 ```
 
-### Long class Methods
+## Long class Methods
 Diagram shows a list of APIs/Methods that Long class provides.
 
 In this post, we will learn few important methods of Long wrapper class.
 ### toString() methods
-String	toString() - Returns a String object representing this Long's value.
-static String	toString(long i) - Returns a String object representing the specified long.
-static String	toString(long i, int radix) - Returns a string representation of the first argument in the radix specified by the second argument.
+* String	toString() - Returns a String object representing this Long's value.
+* static String	toString(long i) - Returns a String object representing the specified long.
+* static String	toString(long i, int radix) - Returns a string representation of the first argument in the radix specified by the second argument.
 
 Example:
 ```
@@ -41,10 +41,10 @@ private static void toStringMethods() {
 }
 ```
 ### valueOf() methods
-static Long	valueOf(long l) - Returns a Long instance representing the specified long value.
-static Long	valueOf(String s) - Returns a Long object holding the value of the specified String.
-static Long	valueOf(String s, in -  radix)
-Returns a Long object holding the value extracted from the specified String when parsed with the radix given by the second argument.
+* static Long	valueOf(long l) - Returns a Long instance representing the specified long value.
+* static Long	valueOf(String s) - Returns a Long object holding the value of the specified String.
+* static Long	valueOf(String s, in -  radix)
+* Returns a Long object holding the value extracted from the specified String when parsed with the radix given by the second argument.
 
 Example:
 ```java
@@ -60,8 +60,8 @@ private static void valueOfMethods() {
 }
 ```
 ### parseLong() methods
-static long	parseLong(String s) - Parses the string argument as a signed decimal long.
-static long	parseLong(String s, int radix) - Parses the string argument as a signed long in the radix specified by the second argument.
+* static long	parseLong(String s) - Parses the string argument as a signed decimal long.
+* static long	parseLong(String s, int radix) - Parses the string argument as a signed long in the radix specified by the second argument.
 Example:
 ```java
 private static void parseLongMethods() {
@@ -75,8 +75,8 @@ private static void parseLongMethods() {
 }
 ```
 ### rotateLeft() and rotateRight() methods
-static long	rotateLeft(long i, int distance) - Returns the value obtained by rotating the two's complement binary representation of the specified long value left by the specified number of bits.
-static long	rotateRight(long i, int distance) - Returns the value obtained by rotating the two's complement binary representation of the specified long value right by the specified number of bits.
+* static long	rotateLeft(long i, int distance) - Returns the value obtained by rotating the two's complement binary representation of the specified long value left by the specified number of bits.
+* static long	rotateRight(long i, int distance) - Returns the value obtained by rotating the two's complement binary representation of the specified long value right by the specified number of bits.
 
 Example:
 ```java
@@ -90,7 +90,7 @@ private static void rotateMethods() {
 }
 ```
 ### decode() method
-static Long	decode(String nm) - Decodes a String into a Long
+* static Long	decode(String nm) - Decodes a String into a Long
 ```java
 private static void decodeMethods() {
 
@@ -110,9 +110,9 @@ private static void decodeMethods() {
 }
 ```
 getLong() method
-static Long	getLong(String nm) - Determines the long value of the system property with the specified name.
-static Long	getLong(String nm, long val) - Determines the long value of the system property with the specified name.
-static Long	getLong(String nm, Long val) - Returns the long value of the system property with the specified name.
+* static Long	getLong(String nm) - Determines the long value of the system property with the specified name.
+* static Long	getLong(String nm, long val) - Determines the long value of the system property with the specified name.
+* static Long	getLong(String nm, Long val) - Returns the long value of the system property with the specified name.
 
 Example:
 ```java
