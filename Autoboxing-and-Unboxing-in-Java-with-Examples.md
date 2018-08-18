@@ -169,8 +169,6 @@ public class AutoUnboxingExample {
 ```
 Output:
 ```
-Output:
-```
 10
 20
 15
