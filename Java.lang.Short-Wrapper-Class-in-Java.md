@@ -119,3 +119,5 @@ compare(x,y) = 10
 x.compareTo(y) = 10
 Short.reverseBytes(to_rev) = 11520
 ```
+## Reference
+https://docs.oracle.com/javase/8/docs/api/java/lang/Short.html
