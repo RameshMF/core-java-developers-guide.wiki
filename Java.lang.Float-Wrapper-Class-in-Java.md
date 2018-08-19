@@ -4,9 +4,9 @@ In addition, this class provides several methods for converting a float to a Str
 
 ## Float class Constructors
 
-Float(double value) - Constructs a newly allocated Float object that represents the argument converted to type float.
-Float(float value) - Constructs a newly allocated Float object that represents the primitive float argument.
-Float(String s) - Constructs a newly allocated Float object that represents the floating-point value of type float represented by the string.
+* Float(double value) - Constructs a newly allocated Float object that represents the argument converted to type float.
+* Float(float value) - Constructs a newly allocated Float object that represents the primitive float argument.
+* Float(String s) - Constructs a newly allocated Float object that represents the floating-point value of type float represented by the string.
 
 Example:
 ```java
