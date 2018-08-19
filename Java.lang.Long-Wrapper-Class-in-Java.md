@@ -109,7 +109,7 @@ private static void decodeMethods() {
 
 }
 ```
-getLong() method
+### getLong() method
 * static Long	getLong(String nm) - Determines the long value of the system property with the specified name.
 * static Long	getLong(String nm, long val) - Determines the long value of the system property with the specified name.
 * static Long	getLong(String nm, Long val) - Returns the long value of the system property with the specified name.
@@ -128,7 +128,7 @@ private static void getLongMethods() {
 	System.out.println("getLong(abcd,10) =" + Long.getLong("abcd", 10));
 }
 ```
-int,byte,short,long,double,float value() methods
+### intValue,byteValue,shortValue,longValue,doubleValue,floatValue() methods
 ```java
 private static void valueMethods() {
 	Long x = new Long(l);
