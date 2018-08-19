@@ -27,7 +27,7 @@ In this post, we will learn few important methods of Long wrapper class.
 * static String	toString(long i, int radix) - Returns a string representation of the first argument in the radix specified by the second argument.
 
 Example:
-```
+```java
 private static void toStringMethods() {
 	// toString()
 	System.out.println("toString(b) = " + Long.toString(l));
@@ -239,7 +239,7 @@ compare(x,y) = 1
 x.compareTo(y) = 1
 ```
 
-Complete Program for Reference
+## Complete Program for Reference
 ```java
 package com.javaguides.corejava.wrapperclasses;
 
