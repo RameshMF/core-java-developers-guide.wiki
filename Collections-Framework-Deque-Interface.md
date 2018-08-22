@@ -67,6 +67,8 @@ public class ArrayDequeExample {
 	}
 }
 ```
+Output:
+```
 element1
 element2
 element3
@@ -111,7 +113,7 @@ element4
 element1
 element2
 ```
-Java ArrayDeque Example: Book Class
+### Java ArrayDeque Example: Book Class
 ```java
 import java.util.ArrayDeque;
 import java.util.Deque;
