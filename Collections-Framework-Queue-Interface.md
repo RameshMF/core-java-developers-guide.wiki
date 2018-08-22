@@ -216,4 +216,6 @@ element3
 element4
 ```
 
-
+## Queue Interface Implementations
+[LinkedList Class](http://www.javaguides.net/2018/06/guide-to-linkedlist-class.html) is general implementation of Queue Interface.
+Learn more about LinkedList APIs with examples on [Guide to LinkedList Class](http://www.javaguides.net/2018/06/guide-to-linkedlist-class.html)
