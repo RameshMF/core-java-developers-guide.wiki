@@ -81,6 +81,8 @@ public class DuplicateFromArray {
 	}
 }
 ```
+Output:
+```
 10
 20
 30
