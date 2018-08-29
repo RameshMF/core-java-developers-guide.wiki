@@ -26,12 +26,14 @@ public class RemoveDuplicatesFromArrayList {
 		listWithDuplicates.add(50);
 		listWithDuplicates.add(10);
 		
-		System.out.println("Before removing duplicates :: " + Arrays.toString(listWithDuplicates.toArray()));
+		System.out.println("Before removing duplicates :: 
+                                 " + Arrays.toString(listWithDuplicates.toArray()));
 		
-	    final List<Integer> listWithoutDuplicates = new ArrayList<>(
-	      new HashSet<>(listWithDuplicates));
+	        final List<Integer> listWithoutDuplicates = new ArrayList<>(
+	        new HashSet<>(listWithDuplicates));
 	    
-	    System.out.println("After removing duplicates :: " + Arrays.toString(listWithoutDuplicates.toArray()));
+	       System.out.println("After removing duplicates :: "
+                                  + Arrays.toString(listWithoutDuplicates.toArray()));
 	}
 }
 ```
@@ -55,12 +57,14 @@ public class RemoveDuplicatesFromArrayList {
 		listWithDuplicates.add(50);
 		listWithDuplicates.add(10);
 		
-		System.out.println("Before removing duplicates :: " + Arrays.toString(listWithDuplicates.toArray()));
+		System.out.println("Before removing duplicates :: "
+                                  + Arrays.toString(listWithDuplicates.toArray()));
 		
 		 final List<Integer> listWithoutDuplicates = listWithDuplicates.stream()
 			     .distinct()
 			     .collect(Collectors.toList());
-	    System.out.println("After removing duplicates :: " + Arrays.toString(listWithoutDuplicates.toArray()));
+	    System.out.println("After removing duplicates :: "
+                               + Arrays.toString(listWithoutDuplicates.toArray()));
 	}
 }
 ```
@@ -90,11 +94,13 @@ public class RemoveDuplicatesFromArrayList {
 		listWithDuplicates.add(50);
 		listWithDuplicates.add(10);
 		
-		System.out.println("Before removing duplicates :: " + Arrays.toString(listWithDuplicates.toArray()));
+		System.out.println("Before removing duplicates :: "
+                + Arrays.toString(listWithDuplicates.toArray()));
 		
 		 final List<Integer> listWithoutDuplicates = new ArrayList<>(
 			      new LinkedHashSet<>(listWithDuplicates));
-	    System.out.println("After removing duplicates :: " + Arrays.toString(listWithoutDuplicates.toArray()));
+	       System.out.println("After removing duplicates :: " 
+               + Arrays.toString(listWithoutDuplicates.toArray()));
 	    
 	}
 }
