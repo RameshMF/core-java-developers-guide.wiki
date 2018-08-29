@@ -42,3 +42,26 @@ public class ReverseArrayWithoutAnotherArray {
 	}
 }
 ```
+Output:
+```
+ before reverse :: 1
+ before reverse :: 2
+ before reverse :: 3
+ before reverse :: 4
+ before reverse :: 5
+ before reverse :: 6
+ before reverse :: 7
+ before reverse :: 8
+ before reverse :: 9
+ before reverse :: 10
+ after reverse :: 10
+ after reverse :: 9
+ after reverse :: 8
+ after reverse :: 7
+ after reverse :: 6
+ after reverse :: 5
+ after reverse :: 4
+ after reverse :: 3
+ after reverse :: 2
+ after reverse :: 1
+```
