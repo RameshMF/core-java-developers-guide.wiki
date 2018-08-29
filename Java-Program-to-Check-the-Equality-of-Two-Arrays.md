@@ -61,7 +61,7 @@ Output:
 ```
 Two Integers are Equal :: true
 ```
-
+## Write equals Generic Method
 
 ```java
 public class CheckTwoArraysAreEqual {
