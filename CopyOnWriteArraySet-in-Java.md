@@ -10,11 +10,15 @@ A CopyOnWriteArraySet that uses an internal CopyOnWriteArrayList for all of its 
 * Iterators do not support the mutative remove operation. 
 * Traversal via iterators is fast and cannot encounter interference from other threads. Iterators rely on unchanging snapshots of the array at the time the iterators were constructed. 
 
-## CopyOnWriteArraySet Class Constructor Summary
+## What will we Learn?
+1. CopyOnWriteArraySet Class Constructor Summary
+1. CopyOnWriteArraySet Class Method Summary
+1. CopyOnWriteArraySet Class Examples
+## 1. CopyOnWriteArraySet Class Constructor Summary
 * CopyOnWriteArraySet() - Creates an empty set.
 * CopyOnWriteArraySet(Collection<? extends E> c) - Creates a set containing all of the elements of the specified collection.
 
-## CopyOnWriteArraySet Class Method Summary
+## 2. CopyOnWriteArraySet Class Method Summary
 * boolean	add(E e) - Adds the specified element to this set if it is not already present.
 * boolean	addAll(Collection<? extends E> c) - Adds all of the elements in the specified collection to this set if they're not already present. 
 * void	clear() - Removes all of the elements from this set.
@@ -33,7 +37,7 @@ A CopyOnWriteArraySet that uses an internal CopyOnWriteArrayList for all of its 
 * Object[]	toArray() - Returns an array containing all of the elements in this set.
 * <T> T[]	toArray(T[] a) - Returns an array containing all of the elements in this set; the runtime type of the returned array is that of the specified array
 
-## CopyOnWriteArraySet Class Examples
+## 3. CopyOnWriteArraySet Class Examples
 Let's look at simple example to demonstrates how to use 
 ```java
 import java.util.Iterator;
