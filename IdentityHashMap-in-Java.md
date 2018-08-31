@@ -1,0 +1,4 @@
+In this article, we’ll discuss IdentityHashMap from the java.util.concurrent package.
+
+This class is not a general-purpose Map implementation! While this class implements the Map interface, it intentionally violates Map's general contract, which mandates the use of the equals method when comparing objects. This class is designed for use only in the rare cases wherein reference-equality semantics are required.
+IdentityHashMap is a HashTable based implementation of Map Interface. Normal Hashmap compares keys using '.equals' method. But Identity Hashmap compares its keys using '==' operator. Hence 'a' and new String('a') are considered as 2 different keys. The initial size of Identity hashmap is 21 while the initial size of normal Hashmap is 16. 
