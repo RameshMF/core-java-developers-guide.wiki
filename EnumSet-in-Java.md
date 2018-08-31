@@ -1,4 +1,4 @@
-In this article, we’ll discuss about EnumSet from the java.util.concurrent package.
+In this article, we’ll discuss about EnumSet from the java.util package.
 
 * EnumSet is a specialized Set implementation for use with enum types. All of the elements in an enum set must come from a single enum type that is specified, explicitly or implicitly, when the set is created. Enum sets are represented internally as bit vectors. This representation is extremely compact and efficient. 
 
