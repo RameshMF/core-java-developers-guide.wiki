@@ -1,5 +1,5 @@
 In this article, we’ll discuss IdentityHashMap from the java.util package.
-What will we Learn?
+## What will we Learn?
 1. IdentityHashMap Class Overview
 1. IdentityHashMap Class Constructors
 1. IdentityHashMap Class Methods
