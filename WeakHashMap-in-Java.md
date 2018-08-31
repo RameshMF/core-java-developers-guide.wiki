@@ -1,3 +1,11 @@
+In this article, we will learn WeakHashMap class with examples.
+
+## What will we Learn?
+1. WeakHashMap Class Overview
+1. WeakHashMap Class Constructor Summary
+1. WeakHashMap Class Constructor Methods
+1. WeakHashMap Class Example
+## 1. WeakHashMap Class Overview
 WeakHashMap is a Hash table based implementation of the Map interface, with weak keys. An entry in a WeakHashMap will automatically be removed when its key is no longer in ordinary use. 
 
 Both null values and the null key are supported. This class has performance characteristics similar to those of the HashMap class, and has the same efficiency parameters of initial capacity and load factor.
@@ -8,14 +16,14 @@ Like most collection classes, this class is not synchronized. A synchronized Wea
 
 This class is a member of the Java Collections Framework.
 
-## WeakHashMap Class Constructor Summary
+## 2. WeakHashMap Class Constructor Summary
 
 * WeakHashMap() - Constructs a new, empty WeakHashMap with the default initial capacity (16) and load factor (0.75).
 * WeakHashMap(int initialCapacity) - Constructs a new, empty WeakHashMap with the given initial capacity and the default load factor (0.75).
 * WeakHashMap(int initialCapacity, float loadFactor) - Constructs a new, empty WeakHashMap with the given initial capacity and the given load factor.
 * WeakHashMap(Map<? extends K,? extends V> m) - Constructs a new WeakHashMap with the same mappings as the specified map.
 
-## WeakHashMap Class Constructor Methods
+## 3. WeakHashMap Class Constructor Methods
 * void	clear() - Removes all of the mappings from this map.
 * boolean	containsKey(Object key) - Returns true if this map contains a mapping for the specified key.
 * boolean	containsValue(Object value) - Returns true if this map maps one or more keys to the specified value.
@@ -31,7 +39,7 @@ This class is a member of the Java Collections Framework.
 * int	size() - Returns the number of key-value mappings in this map.
 * Collection<V>	values() - Returns a Collection view of the values contained in this map.
 
-## WeakHashMap Class Example
+## 4. WeakHashMap Class Example
 As we know that an entry in a WeakHashMap will automatically be removed when its key is no longer externally referenced and the key is due for garbage collection. In this example, we created two keys as key1 and key2 with values "ACTIVE" and "INACTIVE". Now make key1 as null and run the program. The output should be a single entry:
 ```java
 import java.util.Map;
