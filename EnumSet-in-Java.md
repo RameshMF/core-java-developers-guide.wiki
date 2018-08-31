@@ -1,4 +1,9 @@
 In this article, we’ll discuss about EnumSet from the java.util package.
+## What will we Learn?
+1. EnumSet Class Overview
+1. EnumSet Class Method Summary
+1. EnumSet Class Example
+## 1. EnumSet Class Overview
 
 * EnumSet is a specialized Set implementation for use with enum types. All of the elements in an enum set must come from a single enum type that is specified, explicitly or implicitly, when the set is created. Enum sets are represented internally as bit vectors. This representation is extremely compact and efficient. 
 
@@ -17,7 +22,7 @@ For Example:
 
 This class is a member of the [Java Collections Framework](http://www.javaguides.net/p/java-collections-tutorial.html).
 
-## EnumSet Class Method Summary
+## 2. EnumSet Class Method Summary
 
 * static <E extends Enum<E>> EnumSet<E>	allOf(Class<E> elementType) - Creates an enum set containing all of the elements in the specified element type.
 * EnumSet<E>	clone() - Returns a copy of this set.
@@ -33,7 +38,7 @@ This class is a member of the [Java Collections Framework](http://www.javaguides
 * static <E extends Enum<E>> EnumSet<E>	of(E e1, E e2, E e3, E e4, E e5) - Creates an enum set initially containing the specified elements.
 * static <E extends Enum<E>> EnumSet<E>	range(E from, E to) - Creates an enum set initially containing all of the elements in the range defined by the two specified endpoints.
 
-## EnumSet Class Example
+## 3. EnumSet Class Example
 In this example, we have used basic colours RED, GREEN and BLUE to create a custom colour by using EnumSet. As I said, EnumSet is very good for combining effects, whether it's text styles e.g. BOLD and UNDERLINE, as described in Effective Java, or combining basic colours to create custom color here. If you have MS paint, you can even test the combination of colours e.g. you can combine RED and BLUE to create YELLOW, combine all three to create WHITE, or combining RED and BLUE to create PINK.
 
 ```java
