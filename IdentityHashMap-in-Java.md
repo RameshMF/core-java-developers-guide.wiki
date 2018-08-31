@@ -1,5 +1,10 @@
 In this article, we’ll discuss IdentityHashMap from the java.util package.
-
+What will we Learn?
+1. IdentityHashMap Class Overview
+1. IdentityHashMap Class Constructors
+1. IdentityHashMap Class Methods
+1. IdentityHashMap Class Example
+## 1. IdentityHashMap Class Overview
 This class is not a general-purpose Map implementation! While this class implements the Map interface, it intentionally violates Map's general contract, which mandates the use of the equals method when comparing objects. This class is designed for use only in the rare cases wherein reference-equality semantics are required.
 
 IdentityHashMap is a HashTable based implementation of Map Interface. Normal Hashmap compares keys using '.equals' method. But Identity Hashmap compares its keys using '==' operator.
@@ -8,13 +13,13 @@ Note that this implementation is not synchronized. If multiple threads access an
 ```java
    Map m = Collections.synchronizedMap(new IdentityHashMap(...));
 ```
-## IdentityHashMap Class Constructors
+## 2. IdentityHashMap Class Constructors
 
 * IdentityHashMap() - Constructs a new, empty identity hash map with a default expected maximum size (21).
 * IdentityHashMap(int expectedMaxSize) - Constructs a new, empty map with the specified expected maximum size.
 * IdentityHashMap(Map<? extends K,? extends V> m) - Constructs a new identity hash map containing the keys-value mappings in the specified map.
 
-## IdentityHashMap Class Methods
+## 3. IdentityHashMap Class Methods
 * void	clear() - Removes all of the mappings from this map.
 * Object	clone() - Returns a shallow copy of this identity hash map: the keys and values themselves are not cloned.
 * boolean	containsKey(Object key) - Tests whether the specified object reference is a key in this identity hash map.
@@ -33,7 +38,7 @@ Note that this implementation is not synchronized. If multiple threads access an
 * int	size() - Returns the number of key-value mappings in this identity hash map.
 * Collection<V>	values() - Returns a Collection view of the values contained in this map.
 
-## IdentityHashMap Class Example
+## 4. IdentityHashMap Class Example
 As we know that IdentityHashMap is a HashTable based implementation of Map Interface. Normal Hashmap compares keys using '.equals' method. But Identity Hashmap compares its keys using '==' operator. Hence 'a' and new String('a') are considered as 2 different keys. The initial size of Identity hashmap is 21 while the initial size of normal Hashmap is 16.
 ```java
 import java.util.IdentityHashMap;
