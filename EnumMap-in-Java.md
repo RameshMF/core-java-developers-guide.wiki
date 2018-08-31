@@ -1,5 +1,10 @@
 In this article, we will learn all about EnumMap in Java. What is EnumMap and how to use it with examples?
-
+## What will we Learn?
+1. EnumMap Class Overview
+1. EnumMap Class Constructor Summary
+1. EnumMap Class Method Summary
+1. EnumMap Class Examples
+## 1. EnumMap Class Overview
 Like most collection implementations EnumMap is not synchronized. If multiple threads access an enum map concurrently, and at least one of the threads modifies the map, it should be synchronized externally.
 Example:
 ```java
@@ -20,12 +25,12 @@ Example:
 
 6. EnumMap likely gives a better performance than HashMap in Java. So prefer EnumMap if you are going to use enum keys.
 
-## EnumMap Class Constructor Summary
-EnumMap(Class<K> keyType) - Creates an empty enum map with the specified key type.
-EnumMap(EnumMap<K,? extends V> m) - Creates an enum map with the same key type as the specified enum map, initially containing the same mappings (if any).
-EnumMap(Map<K,? extends V> m) - Creates an enum map initialized from the specified map.
+## 2. EnumMap Class Constructor Summary
+* EnumMap(Class<K> keyType) - Creates an empty enum map with the specified key type.
+* EnumMap(EnumMap<K,? extends V> m) - Creates an enum map with the same key type as the specified enum map, initially containing the same mappings (if any).
+* EnumMap(Map<K,? extends V> m) - Creates an enum map initialized from the specified map.
 
-## EnumMap Class Method Summary
+## 3. EnumMap Class Method Summary
 * void	clear() - Removes all mappings from this map.
 * EnumMap<K,V>	clone() - Returns a shallow copy of this enum map.
 * boolean	containsKey(Object key) - Returns true if this map contains a mapping for the specified key.
@@ -41,7 +46,7 @@ EnumMap(Map<K,? extends V> m) - Creates an enum map initialized from the specifi
 * int	size() - Returns the number of key-value mappings in this map.
 * Collection<V>	values() - Returns a Collection view of the values contained in this map.
 
-## EnumMap Class Examples
+## 4. EnumMap Class Examples
 ### Simple Days Enum Example
 In this example, we will use Days enum with all predefined days as keys in EnumMap:
 ```java
