@@ -1,4 +1,4 @@
-In this article, we’ll discuss IdentityHashMap from the java.util.concurrent package.
+In this article, we’ll discuss IdentityHashMap from the java.util package.
 
 This class is not a general-purpose Map implementation! While this class implements the Map interface, it intentionally violates Map's general contract, which mandates the use of the equals method when comparing objects. This class is designed for use only in the rare cases wherein reference-equality semantics are required.
 
