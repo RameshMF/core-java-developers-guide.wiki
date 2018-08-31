@@ -67,3 +67,5 @@ Key : a and Value : J2EE
 Size of map is : 5
 Here 'a' and new String('a') are considered as separate keys
 ```
+## Reference
+https://docs.oracle.com/javase/8/docs/api/java/util/IdentityHashMap.html
