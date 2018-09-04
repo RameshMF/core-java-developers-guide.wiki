@@ -317,7 +317,7 @@ The java.lang.Object.getClass() method returns the runtime class of an object. T
 ### Class<?> getClass() Method Example
 
 The following example shows the usage of lang.Object.getClass() method.
-```
+```java
 public class Person {
 	private String firstName;
 	private String lastName;
