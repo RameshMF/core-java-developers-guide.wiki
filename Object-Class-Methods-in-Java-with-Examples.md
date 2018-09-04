@@ -1,6 +1,8 @@
 In this article, we will explore Object Class Methods with examples.
 
-The java.lang.Object class is the root of the class hierarchy. Every class has Object as a superclass. All objects, including arrays, implement the methods of this class.
+The Object class, in the _java.lang_ package, sits at the top of the class hierarchy tree. Every class is a descendant, direct or indirect, of the Object class. Every class you use or write inherits the instance methods of Object. You need not use any of these methods, but, if you choose to do so, you may need to override them with code that is specific to your class. 
+
+In this article we will discuss below methods inherited from Object class.
 
 ## Object Class Methods
 1. **protected Object clone()**
@@ -12,6 +14,14 @@ The java.lang.Object class is the root of the class hierarchy. Every class has O
 1. **void notifyAll()**
 1. **void wait()**
 1. **String toString()**
+
+The notify, notifyAll, and wait methods of Object all play a part in synchronizing the activities of independently running threads in a program. There are five of these methods:
+
+* public final void notify()
+* public final void notifyAll()
+* public final void wait()
+* public final void wait(long timeout)
+* public final void wait(long timeout, int nanos)
 
 Let's discuss above each method with examples.
 
@@ -236,8 +246,12 @@ Output:
 ```
 Both objects equal :: true
 ```
+Note : If you override equals(), you must override hashCode() as well.
+
 ## 3. protected void finalize() Method 
 The java.lang.Object.finalize() is called by the garbage collector on an object when garbage collection determines that there are no more references to the object. A subclass overrides the finalize method to dispose of system resources or to perform other cleanup.
+
+The _finalize()_ method may be called automatically by the system, but when it is called, or even if it is called, is uncertain. Therefore, you should not rely on this method to do your cleanup for you. For example, if you don't close file descriptors in your code after performing I/O and you expect _finalize()_ to close them for you, you may run out of file descriptors.
 
 ### protected void finalize() Method Example
 
@@ -342,7 +356,7 @@ The general contract of hashCode is:
 * If two objects are equal according to the equals(Object) method, then calling the hashCode method on each of the two objects must produce the same integer result. 
 * It is not required that if two objects are unequal according to the java.lang.Object.equals(java.lang.Object) method, then calling the hashCode method on each of the two objects must produce distinct integer results. However, the programmer should be aware that producing distinct integer results for unequal objects may improve the performance of hash tables. 
 
-## 5. int hashCode() Method Example
+### int hashCode() Method Example
 The following example shows the usage of lang.Object.hashCode() method:
 ```java
 public class Person {
@@ -393,7 +407,7 @@ Let us compile and run the above program, this will produce the following result
 -1066062211
 -1066062211
 ```
-Note that both the objects are same so the hashcode should be same.
+By definition, if two objects are equal, their hash code must also be equal. If you override the _equals()_ method, you change the way two objects are equated and Object's implementation of _hashCode()_ is no longer valid. Therefore, if you override the _equals()_ method, you must also override the _hashCode()_ method as well.
 
 
 ## 6. notify() , 7. notifyAll() and 8. wait() Methods
