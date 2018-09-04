@@ -13,6 +13,8 @@ The java.lang.Object class is the root of the class hierarchy. Every class has O
 1. **void wait()**
 1. **String toString()**
 
+Let's discuss above each method with examples.
+
 ## 1. protected Object clone() Method
 clone() method creates and returns a copy of this object. The precise meaning of "copy" may depend on the class of the object. The general intent is that, for any object x, the expression: 
 ```java
