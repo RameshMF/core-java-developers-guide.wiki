@@ -1,0 +1,1 @@
+In this article, we will discuss all the keywords in the Java programming language. The keywords _const_ and _goto_ are reserved, even though they are not currently used. _true_, _false_, and _null_ might seem like keywords, but they are actually literals; you cannot use them as identifiers in your programs.
